@@ -6,12 +6,15 @@ permalink: /browse/ai/
 
 # AI & network devices
 
-*21 item(s) with an AI angle, across all editions.*
+*23 item(s) with an AI angle, across all editions.*
 
 Items where AI is part of the story: AI-assisted attacks or vulnerability discovery, AI/LLM/AIOps integrations on network gear, or prompt injection against network management.
 
 ## Check Point
 
+- ⚪ [Securing Every Agent: Check Point and Microsoft Agent 365](https://blog.checkpoint.com/security/securing-every-agent-check-point-and-microsoft-agent-365/)  
+  <small>2026-11-30 · Check Point Blog · [in digest]({{ '/2026/11/30/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** The item is entirely about AI: securing and governing AI agents, including unregistered ones, via Check Point's AI Agent Security with Microsoft Agent 365. It is a defensive vendor offering rather than an AI-assisted attack or an AI integration running on network gear, so it is recorded under vendor AI defences.</small>
 - 🔴 [Critical Check Point Management Flaw Lets Unauthenticated Attackers Run Code as Root](https://thehackernews.com/2026/09/critical-check-point-management-server.html)  
   <small>2026-09-18 · The Hacker News · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** None stated in this source.</small>
@@ -74,6 +77,12 @@ Items where AI is part of the story: AI-assisted attacks or vulnerability discov
   <small>**AI angle:** None stated in this source.</small>
 - 🟠 [Securing the unpatchable in an age of AI-driven vulnerabilities](https://blog.talosintelligence.com/securing-the-unpatchable-in-an-age-of-ai-driven-vulnerabilities/)  
   <small>2026-09-17 · Cisco Talos · [in digest]({{ '/2026/09/17/network-security-digest/' | relative_url }})</small>
+
+## IPFire
+
+- ⚪ [Hottest cybersecurity open-source tools of the month: November 2026](https://www.helpnetsecurity.com/2026/11/30/hottest-cybersecurity-open-source-tools-of-the-month-november-2026/)  
+  <small>2026-11-30 · Help Net Security · [in digest]({{ '/2026/11/30/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None. The source describes no AI capability or AI-related risk for this tool.</small>
 
 ## Palo Alto Networks
 
