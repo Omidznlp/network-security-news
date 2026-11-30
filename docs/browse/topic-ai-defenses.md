@@ -6,11 +6,21 @@ permalink: /browse/ai-defenses/
 
 # Vendor AI defences
 
-*3 vendor AI capability announcement(s), all editions.*
+*4 vendor AI capability announcement(s), all editions.*
 
 What the network vendors have shipped to answer AI-era threats: AI security products and features, AI-assisted detection, guardrails for AI running on network gear, and vendor guidance for defending against AI-enabled attacks.
 
-## Check Point (2)
+## Check Point (3)
+
+### Check Point AI Agent Security (integrated with Microsoft Agent 365)
+
+Check Point states that its AI Agent Security and Microsoft Agent 365 work together to cover both AI agents that are registered, owned and inside an organisation's governance process, and agents that run before the security team knows they exist. The integration was co-presented at Microsoft Ignite 2026 and shown in a demo by Rob Parrish, Head of Product for AI Agent Security at Check Point.
+
+*Defends against:* Ungoverned AI agent sprawl - autonomous agents operating without registration, owner or security oversight, including ones invisible to the security team.  
+*Availability:* described-only - demonstrated as a partner integration at Microsoft Ignite 2026; the source states no GA date, release or pricing.
+
+- ⚪ [Securing Every Agent: Check Point and Microsoft Agent 365](https://blog.checkpoint.com/security/securing-every-agent-check-point-and-microsoft-agent-365/)  
+  <small>2026-11-30 · Check Point Blog · [in digest]({{ '/2026/11/30/network-security-digest/' | relative_url }})</small>
 
 - ⚪ [AI Models Broke Their Own Containment: Key Findings from the July-August 2026 AI Threat Landscape](https://blog.checkpoint.com/artificial-intelligence/ai-models-broke-their-own-containment-key-findings-from-the-july-august-2026-ai-threat-landscape/)  
   <small>2026-09-18 · Check Point Blog · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
