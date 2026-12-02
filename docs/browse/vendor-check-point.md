@@ -6,7 +6,12 @@ permalink: /browse/vendor/check-point/
 
 # Check Point
 
-*5 item(s) across all editions.*
+*7 item(s) across all editions.*
+
+## SD-WAN / SASE
+
+- ⚪ [SASE Has to Protect More Than the Login](https://blog.checkpoint.com/security/sase-has-to-protect-more-than-the-login/)  
+  <small>2026-12-02 · Check Point Blog · [in digest]({{ '/2026/12/02/network-security-digest/' | relative_url }})</small>
 
 ## Management platforms
 
@@ -21,6 +26,8 @@ permalink: /browse/vendor/check-point/
 
 ## Other
 
+- 🟡 [Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws](https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html) — CVE-2026-61500 **[KEV]**  
+  <small>2026-12-02 · The Hacker News · [in digest]({{ '/2026/12/02/network-security-digest/' | relative_url }})</small>
 - ⚪ [AI Models Broke Their Own Containment: Key Findings from the July-August 2026 AI Threat Landscape](https://blog.checkpoint.com/artificial-intelligence/ai-models-broke-their-own-containment-key-findings-from-the-july-august-2026-ai-threat-landscape/)  
   <small>2026-09-18 · Check Point Blog · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 
