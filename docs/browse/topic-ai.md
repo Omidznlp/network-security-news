@@ -6,12 +6,18 @@ permalink: /browse/ai/
 
 # AI & network devices
 
-*21 item(s) with an AI angle, across all editions.*
+*27 item(s) with an AI angle, across all editions.*
 
 Items where AI is part of the story: AI-assisted attacks or vulnerability discovery, AI/LLM/AIOps integrations on network gear, or prompt injection against network management.
 
 ## Check Point
 
+- 🟡 [Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws](https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html) — CVE-2026-61500 **[KEV]**  
+  <small>2026-12-02 · The Hacker News · [in digest]({{ '/2026/12/02/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None.</small>
+- ⚪ [SASE Has to Protect More Than the Login](https://blog.checkpoint.com/security/sase-has-to-protect-more-than-the-login/)  
+  <small>2026-12-02 · Check Point Blog · [in digest]({{ '/2026/12/02/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** The post treats AI tool use inside a working session as an ordinary source of post-authentication risk at the SASE edge - a vendor framing AI usage as a network egress and inspection problem rather than an endpoint one.</small>
 - 🔴 [Critical Check Point Management Flaw Lets Unauthenticated Attackers Run Code as Root](https://thehackernews.com/2026/09/critical-check-point-management-server.html)  
   <small>2026-09-18 · The Hacker News · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** None stated in this source.</small>
@@ -30,6 +36,12 @@ Items where AI is part of the story: AI-assisted attacks or vulnerability discov
 
 ## Cisco
 
+- 🟠 [Vulnerabilities in nginx Affecting Cisco Products: November 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s) — CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634  
+  <small>2026-12-02 · Cisco PSIRT · [in digest]({{ '/2026/12/02/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None.</small>
+- 🟠 [Vulnerability in PHP Affecting Cisco Products: November 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe) — CVE-2026-126714  
+  <small>2026-12-02 · Cisco PSIRT · [in digest]({{ '/2026/12/02/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None.</small>
 - 🔴 [Cisco Secure Firewall Adaptive Security Appliance, Secure Firewall Threat Defense, and Secure Firewall Management Center Software Hardening Release: September 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** None stated in this source.</small>
@@ -77,9 +89,18 @@ Items where AI is part of the story: AI-assisted attacks or vulnerability discov
 
 ## Palo Alto Networks
 
+- 🟠 [CVE-2026-114938 Portfolio Status: Impact of Java Vulnerability (CVE-2026-114938) on Palo Alto Networks Products (Severity: CRITICAL)](https://security.paloaltonetworks.com/CVE-2026-114938) — CVE-2026-114938  
+  <small>2026-12-02 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/12/02/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None.</small>
 - ⚪ [Defining the Standard for AI Security](https://www.paloaltonetworks.com/blog/2026/09/defining-the-standard-for-ai-security/)  
   <small>2026-09-18 · Palo Alto Networks Blog · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** Vendor positioning in AI application security; no product capability or availability detail is given in the source.</small>
+
+## Traefik Labs
+
+- ⚪ [Traefik Labs adds policy-aware failover and audit trails to AI inference grids](https://www.helpnetsecurity.com/2026/12/01/traefik-distributed-intelligent-inference/)  
+  <small>2026-12-02 · Help Net Security · [in digest]({{ '/2026/12/02/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** This is an AI-infrastructure governance architecture: policy, failover and audit trails applied to inference requests from both people and AI agents at the network ingress. It is relevant to network teams because it moves AI control points onto the proxy and egress path they already own.</small>
 
 
 <p><a href="{{ "/" | relative_url }}">← All editions</a> · <a href="{{ "/browse/" | relative_url }}">Browse index</a></p>
