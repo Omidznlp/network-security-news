@@ -6,7 +6,17 @@ permalink: /browse/vendor/check-point/
 
 # Check Point
 
-*5 item(s) across all editions.*
+*6 item(s) across all editions.*
+
+## Firewalls
+
+- ⚪ [Post-quantum cryptography: what happened and what to do this week](https://blog.checkpoint.com/security/post-quantum-cryptography-what-happened-and-what-to-do-this-week/)  
+  <small>2026-12-04 · Check Point Blog · [in digest]({{ '/2026/12/04/network-security-digest/' | relative_url }})</small>
+
+## VPN gateways
+
+- ⚪ [Post-quantum cryptography: what happened and what to do this week](https://blog.checkpoint.com/security/post-quantum-cryptography-what-happened-and-what-to-do-this-week/)  
+  <small>2026-12-04 · Check Point Blog · [in digest]({{ '/2026/12/04/network-security-digest/' | relative_url }})</small>
 
 ## Management platforms
 
