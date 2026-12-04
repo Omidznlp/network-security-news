@@ -6,10 +6,17 @@ permalink: /browse/device/vpn-gateway/
 
 # VPN gateways
 
-*2 item(s) across all editions.*
+*4 item(s) across all editions.*
+
+## Check Point
+
+- ⚪ [Post-quantum cryptography: what happened and what to do this week](https://blog.checkpoint.com/security/post-quantum-cryptography-what-happened-and-what-to-do-this-week/)  
+  <small>2026-12-04 · Check Point Blog · [in digest]({{ '/2026/12/04/network-security-digest/' | relative_url }})</small>
 
 ## Cisco
 
+- ⚪ [AI Just Stress-Tested Post-Quantum Cryptography. Don’t Pause. Accelerate.](https://blogs.cisco.com/security/ai-just-stress-tested-post-quantum-cryptography-dont-pause-accelerate/)  
+  <small>2026-12-04 · Cisco Security Blog · [in digest]({{ '/2026/12/04/network-security-digest/' | relative_url }})</small>
 - 🟠 [Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software IKEv2 Certificate Authentication Denial of Service Vulnerability](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-ikev2cert-dos-uWyc2xtv)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 

@@ -6,7 +6,12 @@ permalink: /browse/device/firewall/
 
 # Firewalls
 
-*11 item(s) across all editions.*
+*12 item(s) across all editions.*
+
+## Check Point
+
+- ⚪ [Post-quantum cryptography: what happened and what to do this week](https://blog.checkpoint.com/security/post-quantum-cryptography-what-happened-and-what-to-do-this-week/)  
+  <small>2026-12-04 · Check Point Blog · [in digest]({{ '/2026/12/04/network-security-digest/' | relative_url }})</small>
 
 ## Cisco
 
