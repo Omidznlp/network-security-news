@@ -9,6 +9,8 @@
 "https://sec.cloudapps.cisco.com/security/center/content/ciscosecurityadvisory/cisco-sa-asaftd-eigrp-dos-gohnejsj": "2026-09-18T22:37:58.902913+00:00",
 "https://sec.cloudapps.cisco.com/security/center/content/ciscosecurityadvisory/cisco-sa-asaftd-ikev2cert-dos-uwyc2xtv": "2026-09-18T22:37:58.902913+00:00",
 "https://sec.cloudapps.cisco.com/security/center/content/ciscosecurityadvisory/cisco-sa-asaftd-tcpdns-dos-p6dunjr5": "2026-09-18T22:37:58.902913+00:00",
+"https://sec.cloudapps.cisco.com/security/center/content/ciscosecurityadvisory/cisco-sa-clamav-multi-e93m3vda": "2026-12-05T15:25:19.284715+00:00",
+"https://sec.cloudapps.cisco.com/security/center/content/ciscosecurityadvisory/cisco-sa-emudhra-info-scs22a1r": "2026-12-05T15:25:19.284715+00:00",
 "https://sec.cloudapps.cisco.com/security/center/content/ciscosecurityadvisory/cisco-sa-esa-inj-2blvgmhx": "2026-09-18T22:37:58.902913+00:00",
 "https://sec.cloudapps.cisco.com/security/center/content/ciscosecurityadvisory/cisco-sa-ftd-acl-bypass-8p6vfvw": "2026-09-18T22:37:58.902913+00:00",
 "https://sec.cloudapps.cisco.com/security/center/content/ciscosecurityadvisory/cisco-sa-hardening-asaftdfmc-uvpprohn": "2026-09-18T22:37:58.902913+00:00",
@@ -20,5 +22,6 @@
 "https://www.bleepingcomputer.com/news/security/openai-details-more-cases-of-ai-agents-taking-unauthorized-actions": "2026-09-18T22:37:58.902913+00:00",
 "https://www.darkreading.com/vulnerabilities-threats/cisco-zero-day-api-endpoint-authentication-issues": "2026-09-18T22:37:58.902913+00:00",
 "https://www.paloaltonetworks.com/blog/2026/09/defining-the-standard-for-ai-security": "2026-09-18T22:37:58.902913+00:00",
+"https://www.rapid7.com/blog/post/pt-cisco-atlassian-and-zimbra-etr-coverage-in-a-15-module-release": "2026-12-05T15:25:19.284715+00:00",
 "https://www.securityweek.com/check-point-kaspersky-tanium-patch-product-vulnerabilities": "2026-09-18T22:37:58.902913+00:00"
 }
