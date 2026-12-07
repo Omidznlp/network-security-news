@@ -6,7 +6,7 @@ permalink: /browse/ai/
 
 # AI & network devices
 
-*21 item(s) with an AI angle, across all editions.*
+*27 item(s) with an AI angle, across all editions.*
 
 Items where AI is part of the story: AI-assisted attacks or vulnerability discovery, AI/LLM/AIOps integrations on network gear, or prompt injection against network management.
 
@@ -30,6 +30,24 @@ Items where AI is part of the story: AI-assisted attacks or vulnerability discov
 
 ## Cisco
 
+- 🟡 [Agents Prepared, Humans Decided: Inside the Cisco Live APJC 2026 Agentic SOC](https://blogs.cisco.com/security/clapjc-agentic-soc/)  
+  <small>2026-12-07 · Cisco Security Blog · [in digest]({{ '/2026/12/07/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** The item is itself the AI story of the cycle: agentic triage and response operating over live network telemetry, with the human decision point preserved by design rather than by accident.</small>
+- 🟡 [From Alert to Report in Minutes: AI-driven SecOps at Cisco Live APJC](https://blogs.cisco.com/security/clapjc-agentic-soc-tier1/)  
+  <small>2026-12-07 · Cisco Security Blog · [in digest]({{ '/2026/12/07/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** AI triage plus an MCP-connected assistant inside the alert pipeline - a genuine AI integration, and a new privileged path into operational tooling rather than a reported attack.</small>
+- ⚪ [When Encrypted Traffic Speaks: Cisco + Corelight at Cisco Live](https://blogs.cisco.com/security/clapjc-agentic-soc-eve-corelight/)  
+  <small>2026-12-07 · Cisco Security Blog · [in digest]({{ '/2026/12/07/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** The source does not describe this capability as AI-based; it is part of Cisco's Cisco Live agentic SOC series but the engine itself is not characterised that way here.</small>
+- ⚪ [Automating Access Control Maintenance at Cisco Live AJPC 2026](https://blogs.cisco.com/security/clapjc-agentic-soc-access-control/)  
+  <small>2026-12-07 · Cisco Security Blog · [in digest]({{ '/2026/12/07/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** The source does not present the analyzer as an AI feature, though it appears in Cisco's agentic SOC series; no AI claim is made for it here.</small>
+- ⚪ [High-Volume Reconnaissance: Analyzing a Massive /16 Scan](https://blogs.cisco.com/security/clapjc-agentic-soc-scan/)  
+  <small>2026-12-07 · Cisco Security Blog · [in digest]({{ '/2026/12/07/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** Cisco presents the detection as the work of its agentic SOC, i.e. AI-assisted triage over firewall and sensor telemetry rather than a new detection engine on the device.</small>
+- ⚪ [Setting Up Your Local AI SOC Agent](https://blogs.cisco.com/security/clapjc-agentic-soc-local-ai-agent/)  
+  <small>2026-12-07 · Cisco Security Blog · [in digest]({{ '/2026/12/07/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** A vendor-documented approach to running an AI assistant in security operations, including secret handling - the defensive counterpart to treating AI integrations as privileged admin paths.</small>
 - 🔴 [Cisco Secure Firewall Adaptive Security Appliance, Secure Firewall Threat Defense, and Secure Firewall Management Center Software Hardening Release: September 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** None stated in this source.</small>

@@ -6,10 +6,22 @@ permalink: /browse/year/2026/
 
 # Year 2026
 
-*26 item(s) in this period.*
+*32 item(s) in this period.*
 
-## Cisco (18)
+## Cisco (24)
 
+- 🟡 [Agents Prepared, Humans Decided: Inside the Cisco Live APJC 2026 Agentic SOC](https://blogs.cisco.com/security/clapjc-agentic-soc/)  
+  <small>2026-12-07 · Cisco Security Blog · [in digest]({{ '/2026/12/07/network-security-digest/' | relative_url }})</small>
+- 🟡 [From Alert to Report in Minutes: AI-driven SecOps at Cisco Live APJC](https://blogs.cisco.com/security/clapjc-agentic-soc-tier1/)  
+  <small>2026-12-07 · Cisco Security Blog · [in digest]({{ '/2026/12/07/network-security-digest/' | relative_url }})</small>
+- ⚪ [When Encrypted Traffic Speaks: Cisco + Corelight at Cisco Live](https://blogs.cisco.com/security/clapjc-agentic-soc-eve-corelight/)  
+  <small>2026-12-07 · Cisco Security Blog · [in digest]({{ '/2026/12/07/network-security-digest/' | relative_url }})</small>
+- ⚪ [Automating Access Control Maintenance at Cisco Live AJPC 2026](https://blogs.cisco.com/security/clapjc-agentic-soc-access-control/)  
+  <small>2026-12-07 · Cisco Security Blog · [in digest]({{ '/2026/12/07/network-security-digest/' | relative_url }})</small>
+- ⚪ [High-Volume Reconnaissance: Analyzing a Massive /16 Scan](https://blogs.cisco.com/security/clapjc-agentic-soc-scan/)  
+  <small>2026-12-07 · Cisco Security Blog · [in digest]({{ '/2026/12/07/network-security-digest/' | relative_url }})</small>
+- ⚪ [Setting Up Your Local AI SOC Agent](https://blogs.cisco.com/security/clapjc-agentic-soc-local-ai-agent/)  
+  <small>2026-12-07 · Cisco Security Blog · [in digest]({{ '/2026/12/07/network-security-digest/' | relative_url }})</small>
 - 🔴 [Cisco Secure Firewall Adaptive Security Appliance, Secure Firewall Threat Defense, and Secure Firewall Management Center Software Hardening Release: September 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 - 🔴 [Cisco Zero-Day Highlights API Endpoint Authentication Issues](https://www.darkreading.com/vulnerabilities-threats/cisco-zero-day-api-endpoint-authentication-issues) — CVE-2026-76460 **[KEV]**  

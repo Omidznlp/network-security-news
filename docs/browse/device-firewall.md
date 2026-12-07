@@ -6,10 +6,16 @@ permalink: /browse/device/firewall/
 
 # Firewalls
 
-*11 item(s) across all editions.*
+*14 item(s) across all editions.*
 
 ## Cisco
 
+- ⚪ [When Encrypted Traffic Speaks: Cisco + Corelight at Cisco Live](https://blogs.cisco.com/security/clapjc-agentic-soc-eve-corelight/)  
+  <small>2026-12-07 · Cisco Security Blog · [in digest]({{ '/2026/12/07/network-security-digest/' | relative_url }})</small>
+- ⚪ [Automating Access Control Maintenance at Cisco Live AJPC 2026](https://blogs.cisco.com/security/clapjc-agentic-soc-access-control/)  
+  <small>2026-12-07 · Cisco Security Blog · [in digest]({{ '/2026/12/07/network-security-digest/' | relative_url }})</small>
+- ⚪ [High-Volume Reconnaissance: Analyzing a Massive /16 Scan](https://blogs.cisco.com/security/clapjc-agentic-soc-scan/)  
+  <small>2026-12-07 · Cisco Security Blog · [in digest]({{ '/2026/12/07/network-security-digest/' | relative_url }})</small>
 - 🔴 [Cisco Secure Firewall Adaptive Security Appliance, Secure Firewall Threat Defense, and Secure Firewall Management Center Software Hardening Release: September 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 - 🟠 [Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software IKEv2 Certificate Authentication Denial of Service Vulnerability](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-ikev2cert-dos-uWyc2xtv)  
