@@ -6,7 +6,7 @@ permalink: /browse/device/management-platform/
 
 # Management platforms
 
-*11 item(s) across all editions.*
+*13 item(s) across all editions.*
 
 ## Check Point
 
@@ -21,6 +21,10 @@ permalink: /browse/device/management-platform/
 
 ## Cisco
 
+- 🟡 [Agents Prepared, Humans Decided: Inside the Cisco Live APJC 2026 Agentic SOC](https://blogs.cisco.com/security/clapjc-agentic-soc/)  
+  <small>2026-12-07 · Cisco Security Blog · [in digest]({{ '/2026/12/07/network-security-digest/' | relative_url }})</small>
+- ⚪ [Automating Access Control Maintenance at Cisco Live AJPC 2026](https://blogs.cisco.com/security/clapjc-agentic-soc-access-control/)  
+  <small>2026-12-07 · Cisco Security Blog · [in digest]({{ '/2026/12/07/network-security-digest/' | relative_url }})</small>
 - 🔴 [Cisco Secure Firewall Adaptive Security Appliance, Secure Firewall Threat Defense, and Secure Firewall Management Center Software Hardening Release: September 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 - 🔴 [Cisco Zero-Day Highlights API Endpoint Authentication Issues](https://www.darkreading.com/vulnerabilities-threats/cisco-zero-day-api-endpoint-authentication-issues) — CVE-2026-76460 **[KEV]**  
