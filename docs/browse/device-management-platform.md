@@ -6,10 +6,12 @@ permalink: /browse/device/management-platform/
 
 # Management platforms
 
-*11 item(s) across all editions.*
+*12 item(s) across all editions.*
 
 ## Check Point
 
+- ⚪ [Agent Kill Switch: One Click Stops an AI Agent Session](https://blog.checkpoint.com/ai-security/agent-kill-switch/)  
+  <small>2026-12-08 · Check Point Blog · [in digest]({{ '/2026/12/08/network-security-digest/' | relative_url }})</small>
 - 🔴 [Critical Check Point Management Flaw Lets Unauthenticated Attackers Run Code as Root](https://thehackernews.com/2026/09/critical-check-point-management-server.html)  
   <small>2026-09-18 · The Hacker News · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 - 🟠 [Check Point, Kaspersky, Tanium Patch Product Vulnerabilities](https://www.securityweek.com/check-point-kaspersky-tanium-patch-product-vulnerabilities/)  

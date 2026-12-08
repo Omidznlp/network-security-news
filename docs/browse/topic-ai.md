@@ -6,12 +6,18 @@ permalink: /browse/ai/
 
 # AI & network devices
 
-*21 item(s) with an AI angle, across all editions.*
+*24 item(s) with an AI angle, across all editions.*
 
 Items where AI is part of the story: AI-assisted attacks or vulnerability discovery, AI/LLM/AIOps integrations on network gear, or prompt injection against network management.
 
 ## Check Point
 
+- ⚪ [November 2026 Cyber Threat Landscape: Record Ransomware, Rising GenAI Risk and n0n Taking the Top Spot](https://blog.checkpoint.com/security/november-2026-cyber-threat-landscape-record-ransomware-rising-genai-risk-and-n0n-taking-the-top-spot/)  
+  <small>2026-12-08 · Check Point Blog · [in digest]({{ '/2026/12/08/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** The report quantifies GenAI prompt data-leakage risk (1 in 31 prompts high risk) but is a threat statistics publication, not an AI attack on network infrastructure.</small>
+- ⚪ [Agent Kill Switch: One Click Stops an AI Agent Session](https://blog.checkpoint.com/ai-security/agent-kill-switch/)  
+  <small>2026-12-08 · Check Point Blog · [in digest]({{ '/2026/12/08/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** Vendor-side AI governance: a kill switch and session audit trail for AI agents, recorded under vendor AI defences rather than as an AI attack story.</small>
 - 🔴 [Critical Check Point Management Flaw Lets Unauthenticated Attackers Run Code as Root](https://thehackernews.com/2026/09/critical-check-point-management-server.html)  
   <small>2026-09-18 · The Hacker News · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** None stated in this source.</small>
@@ -77,6 +83,9 @@ Items where AI is part of the story: AI-assisted attacks or vulnerability discov
 
 ## Palo Alto Networks
 
+- ⚪ [Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference](https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/)  
+  <small>2026-12-08 · Unit 42 · [in digest]({{ '/2026/12/08/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** AI security research from a network security vendor, with no product offering attached and no network device in scope.</small>
 - ⚪ [Defining the Standard for AI Security](https://www.paloaltonetworks.com/blog/2026/09/defining-the-standard-for-ai-security/)  
   <small>2026-09-18 · Palo Alto Networks Blog · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** Vendor positioning in AI application security; no product capability or availability detail is given in the source.</small>
