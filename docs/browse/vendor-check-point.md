@@ -6,7 +6,7 @@ permalink: /browse/vendor/check-point/
 
 # Check Point
 
-*5 item(s) across all editions.*
+*6 item(s) across all editions.*
 
 ## Management platforms
 
@@ -21,6 +21,8 @@ permalink: /browse/vendor/check-point/
 
 ## Other
 
+- ⚪ [The Biggest Takeaway from the AI Cryptography News: Build for the Next Change](https://blog.checkpoint.com/security/the-biggest-takeaway-from-the-ai-cryptography-news-build-for-the-next-change/)  
+  <small>2026-12-09 · Check Point Blog · [in digest]({{ '/2026/12/09/network-security-digest/' | relative_url }})</small>
 - ⚪ [AI Models Broke Their Own Containment: Key Findings from the July-August 2026 AI Threat Landscape](https://blog.checkpoint.com/artificial-intelligence/ai-models-broke-their-own-containment-key-findings-from-the-july-august-2026-ai-threat-landscape/)  
   <small>2026-09-18 · Check Point Blog · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 

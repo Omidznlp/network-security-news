@@ -6,11 +6,14 @@ permalink: /browse/ai-defenses/
 
 # Vendor AI defences
 
-*3 vendor AI capability announcement(s), all editions.*
+*5 vendor AI capability announcement(s), all editions.*
 
 What the network vendors have shipped to answer AI-era threats: AI security products and features, AI-assisted detection, guardrails for AI running on network gear, and vendor guidance for defending against AI-enabled attacks.
 
-## Check Point (2)
+## Check Point (3)
+
+- ⚪ [The Biggest Takeaway from the AI Cryptography News: Build for the Next Change](https://blog.checkpoint.com/security/the-biggest-takeaway-from-the-ai-cryptography-news-build-for-the-next-change/)  
+  <small>2026-12-09 · Check Point Blog · [in digest]({{ '/2026/12/09/network-security-digest/' | relative_url }})</small>
 
 - ⚪ [AI Models Broke Their Own Containment: Key Findings from the July-August 2026 AI Threat Landscape](https://blog.checkpoint.com/artificial-intelligence/ai-models-broke-their-own-containment-key-findings-from-the-july-august-2026-ai-threat-landscape/)  
   <small>2026-09-18 · Check Point Blog · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
@@ -36,6 +39,18 @@ Palo Alto Networks describes its work on AI security and states it was named a M
 
 - ⚪ [Defining the Standard for AI Security](https://www.paloaltonetworks.com/blog/2026/09/defining-the-standard-for-ai-security/)  
   <small>2026-09-18 · Palo Alto Networks Blog · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
+
+## Zscaler (1)
+
+### AI security innovations for AI agents (agent discovery, activity visibility, action control, data protection)
+
+Announced capabilities to discover AI agents, understand their activity, control their actions and protect sensitive information wherever the agents operate. The source presents it as giving security teams a way to retrace AI agent actions after an incident.
+
+*Defends against:* Undeclared or unmanaged AI agents operating against enterprise applications and data, and the absence of an audit trail when an agent-driven incident has to be reconstructed.  
+*Availability:* announced - the source names no individual product, version or date
+
+- ⚪ [Zscaler gives security teams a way to retrace AI agent actions after an incident](https://www.helpnetsecurity.com/2026/12/09/zscaler-ai-security-innovations/)  
+  <small>2026-12-09 · Help Net Security · [in digest]({{ '/2026/12/09/network-security-digest/' | relative_url }})</small>
 
 
 <p><a href="{{ "/" | relative_url }}">← All editions</a> · <a href="{{ "/browse/" | relative_url }}">Browse index</a></p>

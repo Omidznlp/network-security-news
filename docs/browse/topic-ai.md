@@ -6,12 +6,15 @@ permalink: /browse/ai/
 
 # AI & network devices
 
-*21 item(s) with an AI angle, across all editions.*
+*23 item(s) with an AI angle, across all editions.*
 
 Items where AI is part of the story: AI-assisted attacks or vulnerability discovery, AI/LLM/AIOps integrations on network gear, or prompt injection against network management.
 
 ## Check Point
 
+- ⚪ [The Biggest Takeaway from the AI Cryptography News: Build for the Next Change](https://blog.checkpoint.com/security/the-biggest-takeaway-from-the-ai-cryptography-news-build-for-the-next-change/)  
+  <small>2026-12-09 · Check Point Blog · [in digest]({{ '/2026/12/09/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** AI-assisted research is now producing cryptanalytic results that move national guidance, and the NSA cited private disclosures from frontier AI companies as the trigger.</small>
 - 🔴 [Critical Check Point Management Flaw Lets Unauthenticated Attackers Run Code as Root](https://thehackernews.com/2026/09/critical-check-point-management-server.html)  
   <small>2026-09-18 · The Hacker News · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** None stated in this source.</small>
@@ -80,6 +83,12 @@ Items where AI is part of the story: AI-assisted attacks or vulnerability discov
 - ⚪ [Defining the Standard for AI Security](https://www.paloaltonetworks.com/blog/2026/09/defining-the-standard-for-ai-security/)  
   <small>2026-09-18 · Palo Alto Networks Blog · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** Vendor positioning in AI application security; no product capability or availability detail is given in the source.</small>
+
+## Zscaler
+
+- ⚪ [Zscaler gives security teams a way to retrace AI agent actions after an incident](https://www.helpnetsecurity.com/2026/12/09/zscaler-ai-security-innovations/)  
+  <small>2026-12-09 · Help Net Security · [in digest]({{ '/2026/12/09/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** Discovery, control and post-incident reconstruction of AI agent activity, positioned as a security-edge capability.</small>
 
 
 <p><a href="{{ "/" | relative_url }}">← All editions</a> · <a href="{{ "/browse/" | relative_url }}">Browse index</a></p>
