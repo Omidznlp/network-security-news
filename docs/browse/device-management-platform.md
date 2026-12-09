@@ -6,7 +6,7 @@ permalink: /browse/device/management-platform/
 
 # Management platforms
 
-*11 item(s) across all editions.*
+*15 item(s) across all editions.*
 
 ## Check Point
 
@@ -35,6 +35,20 @@ permalink: /browse/device/management-platform/
   <small>2026-09-18 · Zero Day Initiative · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 - 🟠 [ZDI-26-709: Cisco Secure Firewall Management Center CommandSinkRmi Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-709/) — CVE-2026-20242  
   <small>2026-09-17 · Zero Day Initiative · [in digest]({{ '/2026/09/17/network-security-digest/' | relative_url }})</small>
+
+## Ivanti
+
+- 🟠 [Ivanti warns of max-severity ITSM remote code execution flaw](https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/)  
+  <small>2026-12-09 · BleepingComputer · [in digest]({{ '/2026/12/09/network-security-digest/' | relative_url }})</small>
+- 🟠 [Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light](https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/)  
+  <small>2026-12-09 · SecurityWeek · [in digest]({{ '/2026/12/09/network-security-digest/' | relative_url }})</small>
+
+## Multiple
+
+- 🟠 [Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login](https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html)  
+  <small>2026-12-09 · The Hacker News · [in digest]({{ '/2026/12/09/network-security-digest/' | relative_url }})</small>
+- 🟡 [Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities](https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/)  
+  <small>2026-12-09 · SecurityWeek · [in digest]({{ '/2026/12/09/network-security-digest/' | relative_url }})</small>
 
 
 <p><a href="{{ "/" | relative_url }}">← All editions</a> · <a href="{{ "/browse/" | relative_url }}">Browse index</a></p>
