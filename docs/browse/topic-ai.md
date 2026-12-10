@@ -6,12 +6,15 @@ permalink: /browse/ai/
 
 # AI & network devices
 
-*21 item(s) with an AI angle, across all editions.*
+*27 item(s) with an AI angle, across all editions.*
 
 Items where AI is part of the story: AI-assisted attacks or vulnerability discovery, AI/LLM/AIOps integrations on network gear, or prompt injection against network management.
 
 ## Check Point
 
+- ⚪ [Zero Trust Is Not Enough for AI Security: How Agents Fail Together](https://blog.checkpoint.com/security/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/)  
+  <small>2026-12-10 · Check Point Blog · [in digest]({{ '/2026/12/10/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** Vendor research on emergent failure modes in multi-agent systems, with a published framework for assessing them - directly applicable to agent-driven network operations.</small>
 - 🔴 [Critical Check Point Management Flaw Lets Unauthenticated Attackers Run Code as Root](https://thehackernews.com/2026/09/critical-check-point-management-server.html)  
   <small>2026-09-18 · The Hacker News · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** None stated in this source.</small>
@@ -30,6 +33,12 @@ Items where AI is part of the story: AI-assisted attacks or vulnerability discov
 
 ## Cisco
 
+- 🟠 [Cisco Advance Notification for Publication of December 16, 2026, Security Advisories](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH)  
+  <small>2026-12-10 · Cisco PSIRT · [in digest]({{ '/2026/12/10/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** Cisco explicitly frames the change in its disclosure process as a response to AI-accelerated vulnerability discovery, which is a signal to shorten patch SLAs for internet-facing firewalls.</small>
+- ⚪ [How Cisco doubled down on identity security in 2026](https://blogs.cisco.com/security/cisco-doubles-down-on-identity/)  
+  <small>2026-12-10 · Cisco Security Blog · [in digest]({{ '/2026/12/10/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** Cisco positions the portfolio expansion as a defence against AI-powered adversaries; the post describes a direction rather than a named capability.</small>
 - 🔴 [Cisco Secure Firewall Adaptive Security Appliance, Secure Firewall Threat Defense, and Secure Firewall Management Center Software Hardening Release: September 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** None stated in this source.</small>
@@ -74,6 +83,21 @@ Items where AI is part of the story: AI-assisted attacks or vulnerability discov
   <small>**AI angle:** None stated in this source.</small>
 - 🟠 [Securing the unpatchable in an age of AI-driven vulnerabilities](https://blog.talosintelligence.com/securing-the-unpatchable-in-an-age-of-ai-driven-vulnerabilities/)  
   <small>2026-09-17 · Cisco Talos · [in digest]({{ '/2026/09/17/network-security-digest/' | relative_url }})</small>
+
+## F5
+
+- 🟠 [F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities](https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/)  
+  <small>2026-12-10 · SecurityWeek · [in digest]({{ '/2026/12/10/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** The exploited SSRF is in F5's own AI security products, AI Guardrails and AI Red Team - the control that inspects AI traffic sits inside the trust boundary and can be made to issue internal requests.</small>
+- 🟠 [F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html) — CVE-2026-144435 **[KEV]**  
+  <small>2026-12-10 · The Hacker News · [in digest]({{ '/2026/12/10/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** This is a vulnerability in an AI security product itself: the guardrail appliance meant to police AI traffic was the exploited component, and its placement inside the network made SSRF useful to an attacker.</small>
+
+## Multiple
+
+- 🔴 [Fortinet, F5 and Palo Alto Networks confirm attacks on their products](https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/) — CVE-2026-147577 **[KEV]**  
+  <small>2026-12-10 · Help Net Security · [in digest]({{ '/2026/12/10/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** One of the three confirmed-exploited products is F5's own AI security tier, AI Guardrails - AI-inspection appliances are now patched on the same urgency clock as firewalls.</small>
 
 ## Palo Alto Networks
 

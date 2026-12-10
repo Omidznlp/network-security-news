@@ -6,10 +6,12 @@ permalink: /browse/vendor/cisco/
 
 # Cisco
 
-*18 item(s) across all editions.*
+*24 item(s) across all editions.*
 
 ## Firewalls
 
+- 🟠 [Cisco Advance Notification for Publication of December 16, 2026, Security Advisories](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH)  
+  <small>2026-12-10 · Cisco PSIRT · [in digest]({{ '/2026/12/10/network-security-digest/' | relative_url }})</small>
 - 🔴 [Cisco Secure Firewall Adaptive Security Appliance, Secure Firewall Threat Defense, and Secure Firewall Management Center Software Hardening Release: September 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 - 🟠 [Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software IKEv2 Certificate Authentication Denial of Service Vulnerability](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-ikev2cert-dos-uWyc2xtv)  
@@ -62,6 +64,16 @@ permalink: /browse/vendor/cisco/
 
 ## Other
 
+- 🔴 [Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access](https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html) — CVE-2026-131530 **[KEV]**  
+  <small>2026-12-10 · The Hacker News · [in digest]({{ '/2026/12/10/network-security-digest/' | relative_url }})</small>
+- 🔴 [Cisco warns of new Secure Email Gateway zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/)  
+  <small>2026-12-10 · BleepingComputer · [in digest]({{ '/2026/12/10/network-security-digest/' | relative_url }})</small>
+- 🔴 [Cisco Warns of Another Exploited Secure Email Gateway Vulnerability](https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/) — CVE-2026-131530 **[KEV]**  
+  <small>2026-12-10 · SecurityWeek · [in digest]({{ '/2026/12/10/network-security-digest/' | relative_url }})</small>
+- 🔴 [Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)](https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/) — CVE-2026-131530 **[KEV]**  
+  <small>2026-12-10 · Help Net Security · [in digest]({{ '/2026/12/10/network-security-digest/' | relative_url }})</small>
+- ⚪ [How Cisco doubled down on identity security in 2026](https://blogs.cisco.com/security/cisco-doubles-down-on-identity/)  
+  <small>2026-12-10 · Cisco Security Blog · [in digest]({{ '/2026/12/10/network-security-digest/' | relative_url }})</small>
 - 🟠 [Cisco Secure Email Gateway SQL Injection Vulnerability](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-inj-2bLVGmhX)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 - 🔴 [CVE-2026-76461: Critical Cisco Secure Email Gateway Vulnerability Exploited in the Wild](https://www.rapid7.com/blog/post/etr-cve-2026-76461-critical-cisco-secure-email-gateway-vulnerability-exploited-in-the-wild) — CVE-2026-76461 **[KEV]**  

@@ -6,7 +6,12 @@ permalink: /browse/vendor/check-point/
 
 # Check Point
 
-*5 item(s) across all editions.*
+*7 item(s) across all editions.*
+
+## Firewalls
+
+- 🟡 [Check Point Research observed mass exploitation attempts of NemesIIS (CVE-2026-142748) impacting 11% of organizations worldwide](https://blog.checkpoint.com/security/check-point-research-observed-mass-exploitation-attempts-of-nemesiis-cve-2026-142748/) — CVE-2026-142748 **[KEV]**  
+  <small>2026-12-10 · Check Point Blog · [in digest]({{ '/2026/12/10/network-security-digest/' | relative_url }})</small>
 
 ## Management platforms
 
@@ -21,6 +26,8 @@ permalink: /browse/vendor/check-point/
 
 ## Other
 
+- ⚪ [Zero Trust Is Not Enough for AI Security: How Agents Fail Together](https://blog.checkpoint.com/security/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/)  
+  <small>2026-12-10 · Check Point Blog · [in digest]({{ '/2026/12/10/network-security-digest/' | relative_url }})</small>
 - ⚪ [AI Models Broke Their Own Containment: Key Findings from the July-August 2026 AI Threat Landscape](https://blog.checkpoint.com/artificial-intelligence/ai-models-broke-their-own-containment-key-findings-from-the-july-august-2026-ai-threat-landscape/)  
   <small>2026-09-18 · Check Point Blog · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 
