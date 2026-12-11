@@ -1,99 +1,101 @@
 {
-  "date": "2026-09-18",
-  "url": "/2026/09/18/network-security-digest/",
-  "item_count": 20,
-  "critical_count": 4,
+  "date": "2026-12-11",
+  "url": "/2026/12/11/network-security-digest/",
+  "item_count": 8,
+  "critical_count": 5,
   "kev": [
-    "CVE-2026-76460"
+    "CVE-2026-0342",
+    "CVE-2026-105519",
+    "CVE-2026-140097"
   ],
-  "feeds_ok": 22,
-  "top_story_title": "Cisco ISE authentication bypass CVE-2026-76460 (CVSS 10.0) is on KEV with a 19 September deadline",
-  "top_story_summary": "Cisco has confirmed active exploitation of CVE-2026-76460, a maximum-severity authentication bypass in Cisco Identity Services Engine (ISE) and the ISE Passive Identity Connector (ISE-PIC). Cisco attributes it to insufficient authentication control on an API endpoint, which lets an unauthenticated, remote attacker bypass the web-based management interface and gain unauthorized access to the device. CISA added it to the Known Exploited Vulnerabilities catalogue on 2026-09-16 with a remediation due date of 2026-09-19 under BOD 26-04; ransomware use is listed as unknown.",
+  "feeds_ok": 23,
+  "top_story_title": "PAN-OS SAML signature flaw CVE-2026-0342 added to CISA KEV, firewalls already targeted",
+  "top_story_summary": "Palo Alto Networks published an advisory for CVE-2026-0342, an improper verification of cryptographic signature vulnerability in PAN-OS SAML authentication, rated HIGH by the vendor's PSIRT. An unauthenticated attacker can trigger a denial of service, or make the affected firewall issue unauthorized requests to internal services. SecurityWeek reports the flaw is being targeted after the patch was released.",
   "top_actions": [
-    "Inventory every ISE and ISE-PIC node (including standby, PAN and MnT personas) with its running patch level, and apply the fixed release named in the Cisco advisory for CVE-2026-76460 - check the vendor advisory for the fixed release, it is not stated in these sources.",
-    "US federal agencies: the BOD 26-04 due date for CVE-2026-76460 is 2026-09-19. If you cannot meet it, follow CISA's instruction to apply vendor mitigations or discontinue use, and record the decision.",
-    "Remove the ISE administrative and API interfaces from any internet-facing or user-reachable path today; permit them only from a dedicated management VLAN or out-of-band network and jump hosts.",
-    "Assume pre-patch compromise on any ISE node that was reachable from an untrusted network: rotate admin credentials, API keys, pxGrid and node certificates, RADIUS/TACACS+ shared secrets and any ERS/OpenAPI service accounts after upgrading.",
-    "Review ISE for unexpected admin users, changed authorisation policies and profiles, new network device entries and modified shared secrets - a policy change is the quiet form of this compromise."
+    "Inventory PAN-OS firewalls and Panorama-managed estates by running version; check the vendor advisory for the fixed release for CVE-2026-0342 and CVE-2026-0343 - do not assume a build number.",
+    "Schedule the upgrade inside the change window, HA pair secondary first, then fail over and patch the primary.",
+    "Until patched, remove management access (HTTPS/SSH/API) from any internet-facing or untrusted interface and restrict it to a dedicated management VLAN or out-of-band network.",
+    "Review SAML authentication profiles: confirm the IdP certificate is pinned where PAN-OS supports it, and restrict which interfaces accept SAML-authenticated sessions.",
+    "After patching, rotate local admin credentials, API keys, certificates and VPN pre-shared keys - a pre-patch compromise survives the upgrade."
   ],
   "executive_summary": [
-    "Cisco ISE CVE-2026-76460 (CVSS 10.0, unauthenticated authentication bypass on an API endpoint) is actively exploited and on CISA KEV with a 2026-09-19 due date - patch the identity platform first.",
-    "Cisco's September 2026 ASA/FTD/FMC hardening release states two of its flaws are already exploited, both in Firewall Management Center: a static credential issue and an authentication bypass.",
-    "Six further Cisco ASA/FTD advisories land at once - four denial of service (IKEv2 certificate, DTLS on 3100/4200, EIGRP, TCP DNS), one syslog CPU exhaustion, and an Object Group Search ACL bypass that lets blocked traffic through.",
-    "Check Point Security Management and Log Servers have a critical unauthenticated remote code execution as root, fixed via LivePatch, with no reported exploitation - this is the box that holds firewall policy.",
-    "Three ZDI advisories cover authenticated Cisco ISE flaws (CVE-2026-20176, CVE-2026-20211, CVE-2026-20235); they chain behind the auth bypass rather than standing alone.",
-    "No source in this window states a fixed version string. Take exact fixed releases from the vendor advisories, not from press coverage."
+    "CVE-2026-0342 in PAN-OS SAML authentication is on the CISA KEV list (added 2026-12-10, due 2026-12-24) and firewalls are being targeted; a second PAN-OS advisory, CVE-2026-0343, covers authenticated RCE.",
+    "F5 confirmed zero-day exploitation against BIG-IP APM, AI Guardrails and AI Red Team - patch, then assume session and credential compromise on APM.",
+    "Citrix patched six critical NetScaler ADC, Gateway and Console flaws allowing RCE and authentication bypass; separately, a China-nexus cluster was found installing a firmware-resistant bootkit on NetScaler appliances, which a normal upgrade will not remove.",
+    "An exposed ransomware staging server exposed 238 compromised FortiGate firewalls across 27 countries, used for credential theft and network access.",
+    "A 2013-era NETGEAR router flaw (CVE-2024-12847) is still being exploited to drop cryptominers - end-of-life SOHO and branch routers remain the easiest edge foothold.",
+    "Four collected items were not network infrastructure (Vite, Microsoft IIS, AI agent governance survey, national passport systems) and were dropped."
   ],
   "key_actions": [
-    "**Cisco** \u2014 Confirm the running ASA, FTD and FMC versions against Cisco's fixed-release table in the hardening advisory - check the vendor advisory for the fixed release, no version is stated in this source.",
-    "**Cisco** \u2014 Patch FMC before the managed FTD devices, then upgrade firewalls in the change window, HA pair secondary first, and verify policy deploy afterwards.",
-    "**Cisco** \u2014 Patch ISE and ISE-PIC to the fixed release named in the Cisco advisory - check the vendor advisory for the fixed release.",
-    "**Cisco** \u2014 Meet or formally document the CISA BOD 26-04 due date of 2026-09-19 if you are in scope; otherwise apply vendor mitigations or discontinue use as the KEV entry instructs.",
-    "**Cisco** \u2014 Upgrade ISE to the fixed release stated in the Cisco advisory - check the vendor advisory for the fixed release.",
-    "**Cisco** \u2014 Before the upgrade, capture ISE logs and configuration for forensics; patching overwrites some of the evidence you would want later.",
-    "**Check Point** \u2014 Confirm LivePatch is enabled and has actually applied the fix on every Security Management Server and Log Server - verify the installed patch level rather than assuming the channel delivered it.",
-    "**Check Point** \u2014 Remove management server access from any untrusted or internet-facing network; SmartConsole and management traffic belong on a dedicated management VLAN or out-of-band network."
+    "**Palo Alto Networks** \u2014 Confirm the running PAN-OS version against the vendor's fixed-release table; schedule the upgrade inside the change window, HA pair secondary first.",
+    "**Palo Alto Networks** \u2014 Remove management access (HTTPS/SSH/API) from any untrusted or internet-facing interface; restrict to a dedicated management VLAN or out-of-band network.",
+    "**F5** \u2014 Patch to the vendor's fixed build on every unit in the device group and verify config sync after upgrade; apply the vendor's integrity check if one is offered for these products.",
+    "**F5** \u2014 Terminate all active APM sessions and revoke session tokens after upgrade; assume stolen session cookies.",
+    "**Citrix** \u2014 Apply the vendor fix to every unit in the HA pair and device group; verify config sync after upgrade, and patch NetScaler Console before the ADC and Gateway instances it manages.",
+    "**Citrix** \u2014 Remove the NetScaler management interface (NSIP and Console UI) from public exposure entirely; restrict to the management network.",
+    "**Citrix** \u2014 Identify every NetScaler appliance that has been internet-facing and treat any that ran an unpatched build as suspect pending assessment.",
+    "**Citrix** \u2014 Do not rely on a firmware upgrade as remediation: engage the vendor for integrity verification and bootloader-level validation guidance before returning a suspect appliance to service."
   ],
   "ai_defenses": [
     {
-      "vendor": "Check Point",
-      "solution": "Agentic network security management",
-      "what_it_does": "Check Point describes agentic AI taking on day-to-day security operations work in hybrid mesh environments, setting out four ways agentic network security management improves security operations where environments change faster than teams can manage them manually. The post describes the approach; it does not state a product name, release or availability date."
+      "vendor": "F5",
+      "solution": "F5 AI Guardrails and F5 AI Red Team",
+      "what_it_does": "Named by F5 as products alongside BIG-IP APM in its patch warning. The source identifies them only by name and states that vulnerabilities in them were exploited as zero-days; it gives no description of their functionality."
     },
     {
-      "vendor": "Palo Alto Networks",
-      "solution": "AI Application Security",
-      "what_it_does": "Palo Alto Networks describes its work on AI security and states it was named a Market Shaper in the 2026 September Gartner Emerging Market Quadrant for AI Application Security - Established Vendors. The collected text names no specific product, feature or capability detail."
+      "vendor": "Citrix",
+      "solution": "AI-assisted code analysis in the Cloud Software Group secure development lifecycle",
+      "what_it_does": "Cloud Software Group says it expanded its secure development lifecycle by integrating advanced AI-assisted code analysis to proactively identify and remediate potential vulnerabilities. It is credited in the bulletin that patched six critical NetScaler ADC, Gateway and Console flaws."
     }
   ],
   "headlines": [
     {
-      "title": "Cisco Secure Firewall Adaptive Security Appliance, Secure Firewall Threat Defense, and Secure Firewall Management Center Software Hardening Release: September 2026",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN",
-      "summary": "Cisco's September 2026 hardening release for ASA, FTD and FMC software fixes multiple internally found flaws, two of them already exploited in Firewall Management Center.",
+      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+      "link": "https://security.paloaltonetworks.com/CVE-2026-0342",
+      "summary": "PAN-OS SAML authentication fails to verify cryptographic signatures properly, letting an unauthenticated attacker DoS the firewall or make it call internal services; now KEV-listed.",
       "relevance": "critical",
-      "vendor": "Cisco",
-      "source": "Cisco PSIRT"
+      "vendor": "Palo Alto Networks",
+      "source": "Palo Alto Networks PSIRT"
     },
     {
-      "title": "Cisco Zero-Day Highlights API Endpoint Authentication Issues",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/cisco-zero-day-api-endpoint-authentication-issues",
-      "summary": "CVE-2026-76460, a CVSS 10.0 authentication bypass on a Cisco ISE API endpoint, is on CISA's KEV list with a 2026-09-19 remediation deadline.",
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "summary": "F5 told customers to patch BIG-IP APM, AI Guardrails and AI Red Team flaws that attackers had already exploited as zero-days.",
       "relevance": "critical",
-      "vendor": "Cisco",
-      "source": "Dark Reading"
+      "vendor": "F5",
+      "source": "BleepingComputer"
     },
     {
-      "title": "Cisco Warns of New Zero-Day ISE Auth Bypass (CVSS 10.0) Exploited in Active Attacks",
-      "link": "https://thehackernews.com/2026/09/cisco-warns-of-new-zero-day-ise-auth.html",
-      "summary": "Cisco confirms active exploitation of a maximum-severity ISE authentication bypass caused by insufficient authentication control on an API endpoint.",
+      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "summary": "Citrix patched six critical flaws in customer-managed NetScaler ADC, Gateway and Console that could allow remote code execution and authentication bypass.",
       "relevance": "critical",
-      "vendor": "Cisco",
+      "vendor": "Citrix",
       "source": "The Hacker News"
     },
     {
-      "title": "Critical Check Point Management Flaw Lets Unauthenticated Attackers Run Code as Root",
-      "link": "https://thehackernews.com/2026/09/critical-check-point-management-server.html",
-      "summary": "Check Point Security Management and Log Servers accept unauthenticated network requests that run code as root; a LivePatch fix is out with no reported exploitation.",
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "summary": "A suspected China-nexus espionage cluster installed a bootkit on Citrix NetScaler appliances that survives firmware updates, alongside two months of pre-patch SharePoint zero-day use.",
       "relevance": "critical",
-      "vendor": "Check Point",
+      "vendor": "Citrix",
       "source": "The Hacker News"
     },
     {
-      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software IKEv2 Certificate Authentication Denial of Service Vulnerability",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-ikev2cert-dos-uWyc2xtv",
-      "summary": "An unauthenticated attacker can crash Cisco ASA and FTD firewalls by starting an IKEv2 VPN connection with a crafted certificate, and Cisco states there is no workaround.",
-      "relevance": "high",
-      "vendor": "Cisco",
-      "source": "Cisco PSIRT"
+      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+      "link": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+      "summary": "Attackers are targeting PAN-OS firewalls through CVE-2026-0342, a SAML authentication validation bug that can cause denial of service, days after the patch shipped.",
+      "relevance": "critical",
+      "vendor": "Palo Alto Networks",
+      "source": "SecurityWeek"
     },
     {
-      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software for Secure Firewall 3100 and 4200 Series DTLS Denial of Service Vulnerability",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-dtls-dos-Kp57HkyO",
-      "summary": "Crafted DTLS traffic reloads Cisco Secure Firewall 3100 and 4200 Series appliances running ASA or FTD software; Cisco states workarounds exist.",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "summary": "An exposed ransomware staging server revealed 238 compromised FortiGate firewalls in 27 countries, used to steal credentials and reach corporate networks.",
       "relevance": "high",
-      "vendor": "Cisco",
-      "source": "Cisco PSIRT"
+      "vendor": "Fortinet",
+      "source": "BleepingComputer"
     }
   ]
 }

@@ -6,7 +6,7 @@ permalink: /browse/ai/
 
 # AI & network devices
 
-*21 item(s) with an AI angle, across all editions.*
+*23 item(s) with an AI angle, across all editions.*
 
 Items where AI is part of the story: AI-assisted attacks or vulnerability discovery, AI/LLM/AIOps integrations on network gear, or prompt injection against network management.
 
@@ -74,6 +74,18 @@ Items where AI is part of the story: AI-assisted attacks or vulnerability discov
   <small>**AI angle:** None stated in this source.</small>
 - 🟠 [Securing the unpatchable in an age of AI-driven vulnerabilities](https://blog.talosintelligence.com/securing-the-unpatchable-in-an-age-of-ai-driven-vulnerabilities/)  
   <small>2026-09-17 · Cisco Talos · [in digest]({{ '/2026/09/17/network-security-digest/' | relative_url }})</small>
+
+## Citrix
+
+- 🔴 [Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass](https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html)  
+  <small>2026-12-11 · The Hacker News · [in digest]({{ '/2026/12/11/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** Cloud Software Group attributes part of this bulletin to AI-assisted code analysis added to its secure development lifecycle - vendor-side AI is compressing the time between a flaw existing and a patch shipping, and therefore the time defenders have after disclosure.</small>
+
+## F5
+
+- 🔴 [F5 warns of BIG-IP APM, AI security zero-days exploited in attacks](https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/)  
+  <small>2026-12-11 · BleepingComputer · [in digest]({{ '/2026/12/11/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** Two of the three exploited products, AI Guardrails and AI Red Team, are AI security offerings - AI defensive tooling attached to access infrastructure is now a zero-day target in its own right.</small>
 
 ## Palo Alto Networks
 
