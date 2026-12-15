@@ -6,7 +6,7 @@ permalink: /browse/device/firewall/
 
 # Firewalls
 
-*11 item(s) across all editions.*
+*14 item(s) across all editions.*
 
 ## Cisco
 
@@ -32,6 +32,18 @@ permalink: /browse/device/firewall/
   <small>2026-09-17 · Zero Day Initiative · [in digest]({{ '/2026/09/17/network-security-digest/' | relative_url }})</small>
 - 🟠 [Securing the unpatchable in an age of AI-driven vulnerabilities](https://blog.talosintelligence.com/securing-the-unpatchable-in-an-age-of-ai-driven-vulnerabilities/)  
   <small>2026-09-17 · Cisco Talos · [in digest]({{ '/2026/09/17/network-security-digest/' | relative_url }})</small>
+
+## Fortinet
+
+- 🟠 [SSHole password authentication bypass (CVE-2026-123158)](https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-297) — CVE-2026-123158 **[KEV]**  
+  <small>2026-12-15 · Fortinet PSIRT · [in digest]({{ '/2026/12/15/network-security-digest/' | relative_url }})</small>
+
+## Palo Alto Networks
+
+- 🔴 [CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)](https://security.paloaltonetworks.com/CVE-2026-0342) — CVE-2026-0342 **[KEV]**  
+  <small>2026-12-15 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/12/15/network-security-digest/' | relative_url }})</small>
+- 🟡 [CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)](https://security.paloaltonetworks.com/CVE-2026-0343) — CVE-2026-0343  
+  <small>2026-12-15 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/12/15/network-security-digest/' | relative_url }})</small>
 
 
 <p><a href="{{ "/" | relative_url }}">← All editions</a> · <a href="{{ "/browse/" | relative_url }}">Browse index</a></p>

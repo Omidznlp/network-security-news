@@ -6,10 +6,19 @@ permalink: /browse/vendor/palo-alto-networks/
 
 # Palo Alto Networks
 
-*2 item(s) across all editions.*
+*4 item(s) across all editions.*
+
+## Firewalls
+
+- 🔴 [CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)](https://security.paloaltonetworks.com/CVE-2026-0342) — CVE-2026-0342 **[KEV]**  
+  <small>2026-12-15 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/12/15/network-security-digest/' | relative_url }})</small>
+- 🟡 [CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)](https://security.paloaltonetworks.com/CVE-2026-0343) — CVE-2026-0343  
+  <small>2026-12-15 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/12/15/network-security-digest/' | relative_url }})</small>
 
 ## VPN gateways
 
+- 🔴 [CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)](https://security.paloaltonetworks.com/CVE-2026-0342) — CVE-2026-0342 **[KEV]**  
+  <small>2026-12-15 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/12/15/network-security-digest/' | relative_url }})</small>
 - 🟡 [CVE-2026-0307 GlobalProtect App: Local Privilege Escalation Vulnerabilities (Severity: MEDIUM)](https://security.paloaltonetworks.com/CVE-2026-0307) — CVE-2026-0307  
   <small>2026-09-17 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/09/17/network-security-digest/' | relative_url }})</small>
 
