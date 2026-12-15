@@ -6,12 +6,15 @@ permalink: /browse/ai/
 
 # AI & network devices
 
-*21 item(s) with an AI angle, across all editions.*
+*27 item(s) with an AI angle, across all editions.*
 
 Items where AI is part of the story: AI-assisted attacks or vulnerability discovery, AI/LLM/AIOps integrations on network gear, or prompt injection against network management.
 
 ## Check Point
 
+- ⚪ [Check Point’s Cybersecurity Predictions 2027: Security at Machine Speed and the Ten Shifts CISOs and Boards Must Prepare For](https://blog.checkpoint.com/security/check-points-cybersecurity-predictions-2027-security-at-machine-speed-and-the-ten-shifts-cisos-and-boards-must-prepare-for/)  
+  <small>2026-12-15 · Check Point Blog · [in digest]({{ '/2026/12/15/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** The whole post is an AI forecast: machine-speed exploitation and ungoverned AI agents inside the enterprise. Treat it as a vendor position rather than evidence; it names no capability Check Point ships to address it.</small>
 - 🔴 [Critical Check Point Management Flaw Lets Unauthenticated Attackers Run Code as Root](https://thehackernews.com/2026/09/critical-check-point-management-server.html)  
   <small>2026-09-18 · The Hacker News · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** None stated in this source.</small>
@@ -30,6 +33,12 @@ Items where AI is part of the story: AI-assisted attacks or vulnerability discov
 
 ## Cisco
 
+- 🟠 [Vulnerabilities in nginx Affecting Cisco Products: November 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s) — CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634  
+  <small>2026-12-15 · Cisco PSIRT · [in digest]({{ '/2026/12/15/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None stated in the source.</small>
+- ⚪ [Secure Every Connection Without Slowing Education](https://blogs.cisco.com/security/secure-every-connection-without-slowing-education/)  
+  <small>2026-12-15 · Cisco Security Blog · [in digest]({{ '/2026/12/15/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None - the post does not mention AI.</small>
 - 🔴 [Cisco Secure Firewall Adaptive Security Appliance, Secure Firewall Threat Defense, and Secure Firewall Management Center Software Hardening Release: September 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** None stated in this source.</small>
@@ -75,8 +84,20 @@ Items where AI is part of the story: AI-assisted attacks or vulnerability discov
 - 🟠 [Securing the unpatchable in an age of AI-driven vulnerabilities](https://blog.talosintelligence.com/securing-the-unpatchable-in-an-age-of-ai-driven-vulnerabilities/)  
   <small>2026-09-17 · Cisco Talos · [in digest]({{ '/2026/09/17/network-security-digest/' | relative_url }})</small>
 
+## Fortinet
+
+- 🟠 [SSHole password authentication bypass (CVE-2026-123158)](https://fortiguard.fortinet.com/psirt/cvrf/FG-IR-26-297) — CVE-2026-123158 **[KEV]**  
+  <small>2026-12-15 · Fortinet PSIRT · [in digest]({{ '/2026/12/15/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None stated in the source.</small>
+
 ## Palo Alto Networks
 
+- 🔴 [CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)](https://security.paloaltonetworks.com/CVE-2026-0342) — CVE-2026-0342 **[KEV]**  
+  <small>2026-12-15 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/12/15/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None stated in the source.</small>
+- 🟡 [CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)](https://security.paloaltonetworks.com/CVE-2026-0343) — CVE-2026-0343  
+  <small>2026-12-15 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/12/15/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None stated in the source.</small>
 - ⚪ [Defining the Standard for AI Security](https://www.paloaltonetworks.com/blog/2026/09/defining-the-standard-for-ai-security/)  
   <small>2026-09-18 · Palo Alto Networks Blog · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** Vendor positioning in AI application security; no product capability or availability detail is given in the source.</small>
