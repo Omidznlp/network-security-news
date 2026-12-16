@@ -6,12 +6,15 @@ permalink: /browse/ai/
 
 # AI & network devices
 
-*21 item(s) with an AI angle, across all editions.*
+*23 item(s) with an AI angle, across all editions.*
 
 Items where AI is part of the story: AI-assisted attacks or vulnerability discovery, AI/LLM/AIOps integrations on network gear, or prompt injection against network management.
 
 ## Check Point
 
+- ⚪ [The Year AI Got the Keys: 2026 in AI Security and Eight Predictions for 2027](https://blog.checkpoint.com/ai-security/ai-security-predictions-2027/)  
+  <small>2026-12-16 · Check Point Blog · [in digest]({{ '/2026/12/16/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** A vendor retrospective on AI agents operating with employee credentials against production systems. It is a trend argument, not an advisory, and it names no product; the relevance to network teams is that unmanaged agent credentials for network devices are an administrative path nobody inventoried.</small>
 - 🔴 [Critical Check Point Management Flaw Lets Unauthenticated Attackers Run Code as Root](https://thehackernews.com/2026/09/critical-check-point-management-server.html)  
   <small>2026-09-18 · The Hacker News · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** None stated in this source.</small>
@@ -30,6 +33,9 @@ Items where AI is part of the story: AI-assisted attacks or vulnerability discov
 
 ## Cisco
 
+- 🟠 [Cisco Advance Notification for Publication of December 16, 2026, Security Advisories](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH) — CVE-2026-131524, CVE-2026-131525, CVE-2026-131526, CVE-2026-131527, CVE-2026-131529  
+  <small>2026-12-16 · Cisco PSIRT · [in digest]({{ '/2026/12/16/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** The notification refers customers to a Cisco document on changes to PSIRT vulnerability disclosure, titled around "A Predictable, Customer-Focused Response to AI-Accelera..." (the feed entry truncates the title). The vendor is explicitly framing its disclosure process as a response to AI-accelerated vulnerability discovery, which is an argument for compressing patch SLAs on internet-facing Cisco devices.</small>
 - 🔴 [Cisco Secure Firewall Adaptive Security Appliance, Secure Firewall Threat Defense, and Secure Firewall Management Center Software Hardening Release: September 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** None stated in this source.</small>
