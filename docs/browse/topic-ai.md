@@ -6,7 +6,7 @@ permalink: /browse/ai/
 
 # AI & network devices
 
-*21 item(s) with an AI angle, across all editions.*
+*22 item(s) with an AI angle, across all editions.*
 
 Items where AI is part of the story: AI-assisted attacks or vulnerability discovery, AI/LLM/AIOps integrations on network gear, or prompt injection against network management.
 
@@ -74,6 +74,12 @@ Items where AI is part of the story: AI-assisted attacks or vulnerability discov
   <small>**AI angle:** None stated in this source.</small>
 - 🟠 [Securing the unpatchable in an age of AI-driven vulnerabilities](https://blog.talosintelligence.com/securing-the-unpatchable-in-an-age-of-ai-driven-vulnerabilities/)  
   <small>2026-09-17 · Cisco Talos · [in digest]({{ '/2026/09/17/network-security-digest/' | relative_url }})</small>
+
+## Citrix
+
+- 🔴 [Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html) — CVE-2026-141110  
+  <small>2026-12-16 · The Hacker News · [in digest]({{ '/2026/12/16/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** The reporting attributes the exploitation to an agentic threat actor that completed reconnaissance, exploitation and configuration theft in roughly six hours - evidence that patch windows for internet-facing network devices must now be measured in days.</small>
 
 ## Palo Alto Networks
 
