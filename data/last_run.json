@@ -1,16 +1,16 @@
 {
-  "at": "2026-09-18T22:43:31.464746+00:00",
+  "at": "2026-12-17T12:42:38.947710+00:00",
   "edition": "daily",
   "stats": {
-    "feeds_ok": 22,
-    "feeds_failed": 1,
-    "raw": 709,
-    "fresh": 96,
-    "on_topic": 22,
-    "digest": 22,
-    "skipped_old": 614,
+    "feeds_ok": 23,
+    "feeds_failed": 0,
+    "raw": 739,
+    "fresh": 68,
+    "on_topic": 20,
+    "digest": 19,
+    "skipped_old": 671,
     "skipped_seen": 0
   },
-  "analysis_mode": "claude-code-action",
-  "post": "docs/_posts/2026-09-18-network-security-digest.md"
+  "analysis_mode": "rule-based (agent output unusable)",
+  "post": "docs/_posts/2026-12-17-network-security-digest.md"
 }
