@@ -6,12 +6,24 @@ permalink: /browse/ai/
 
 # AI & network devices
 
-*21 item(s) with an AI angle, across all editions.*
+*32 item(s) with an AI angle, across all editions.*
 
 Items where AI is part of the story: AI-assisted attacks or vulnerability discovery, AI/LLM/AIOps integrations on network gear, or prompt injection against network management.
 
+## Barracuda
+
+- 🔴 [New Barracuda ESG vulnerability exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/)  
+  <small>2026-12-18 · BleepingComputer · [in digest]({{ '/2026/12/18/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None.</small>
+- 🔴 [Barracuda Warns of Third Exploited ESG Vulnerability Since November](https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/) — CVE-2026-151754 **[KEV]**  
+  <small>2026-12-18 · SecurityWeek · [in digest]({{ '/2026/12/18/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None.</small>
+
 ## Check Point
 
+- ⚪ [Check Point AI Security Now Available as a Third-Party Guardrail for Amazon Bedrock AgentCore](https://blog.checkpoint.com/ai-security/check-point-ai-security-now-available-as-a-third-party-guardrail-for-amazon-bedrock-agentcore/)  
+  <small>2026-12-18 · Check Point Blog · [in digest]({{ '/2026/12/18/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** A network security vendor extending its policy enforcement from prompts to AI agent actions, offered as a guardrail inside another vendor's agent runtime.</small>
 - 🔴 [Critical Check Point Management Flaw Lets Unauthenticated Attackers Run Code as Root](https://thehackernews.com/2026/09/critical-check-point-management-server.html)  
   <small>2026-09-18 · The Hacker News · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** None stated in this source.</small>
@@ -30,6 +42,12 @@ Items where AI is part of the story: AI-assisted attacks or vulnerability discov
 
 ## Cisco
 
+- 🔴 [Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x)  
+  <small>2026-12-18 · Cisco PSIRT · [in digest]({{ '/2026/12/18/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None.</small>
+- 🟡 [Vulnerabilities in nginx Affecting Cisco Products: November 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s) — CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634  
+  <small>2026-12-18 · Cisco PSIRT · [in digest]({{ '/2026/12/18/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None.</small>
 - 🔴 [Cisco Secure Firewall Adaptive Security Appliance, Secure Firewall Threat Defense, and Secure Firewall Management Center Software Hardening Release: September 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** None stated in this source.</small>
@@ -75,11 +93,35 @@ Items where AI is part of the story: AI-assisted attacks or vulnerability discov
 - 🟠 [Securing the unpatchable in an age of AI-driven vulnerabilities](https://blog.talosintelligence.com/securing-the-unpatchable-in-an-age-of-ai-driven-vulnerabilities/)  
   <small>2026-09-17 · Cisco Talos · [in digest]({{ '/2026/09/17/network-security-digest/' | relative_url }})</small>
 
+## Multiple
+
+- 🟠 [CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html) — CVE-2026-133146 **[KEV]**  
+  <small>2026-12-18 · The Hacker News · [in digest]({{ '/2026/12/18/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None.</small>
+- 🟠 [From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign](https://feeds.fortinet.com/~/977269583/0/fortinet/blog/threat-research~From-Edge-Device-to-Backdoor-Inside-a-MultiArchitecture-VShell-Campaign)  
+  <small>2026-12-18 · Fortinet Blog · [in digest]({{ '/2026/12/18/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None.</small>
+
 ## Palo Alto Networks
 
+- ⚪ [PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)](https://security.paloaltonetworks.com/PAN-SA-2026-0006)  
+  <small>2026-12-18 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/12/18/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None.</small>
 - ⚪ [Defining the Standard for AI Security](https://www.paloaltonetworks.com/blog/2026/09/defining-the-standard-for-ai-security/)  
   <small>2026-09-18 · Palo Alto Networks Blog · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
   <small>**AI angle:** Vendor positioning in AI application security; no product capability or availability detail is given in the source.</small>
+
+## SonicWall
+
+- 🔴 [SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html) — CVE-2026-152654  
+  <small>2026-12-18 · The Hacker News · [in digest]({{ '/2026/12/18/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None.</small>
+- 🟠 [SonicWall Fixes SMA 1000 Flaw After Suspected Attacks](https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/)  
+  <small>2026-12-18 · SecurityWeek · [in digest]({{ '/2026/12/18/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None.</small>
+- 🟠 [SonicWall warns of critical SMA1000 flaw targeted in attacks](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/)  
+  <small>2026-12-18 · BleepingComputer · [in digest]({{ '/2026/12/18/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None.</small>
 
 
 <p><a href="{{ "/" | relative_url }}">← All editions</a> · <a href="{{ "/browse/" | relative_url }}">Browse index</a></p>

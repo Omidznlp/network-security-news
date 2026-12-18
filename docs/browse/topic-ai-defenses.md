@@ -6,11 +6,21 @@ permalink: /browse/ai-defenses/
 
 # Vendor AI defences
 
-*3 vendor AI capability announcement(s), all editions.*
+*4 vendor AI capability announcement(s), all editions.*
 
 What the network vendors have shipped to answer AI-era threats: AI security products and features, AI-assisted detection, guardrails for AI running on network gear, and vendor guidance for defending against AI-enabled attacks.
 
-## Check Point (2)
+## Check Point (3)
+
+### Check Point AI Security (third-party guardrail for Amazon Bedrock AgentCore)
+
+Integrates with Amazon Bedrock AgentCore through third-party guardrails, a capability in AgentCore Policy, to secure the actions and interactions AI agents perform across applications, data and enterprise systems rather than the prompt alone.
+
+*Defends against:* Abuse of agentic AI, where an agent that acts across enterprise systems turns every action into attack surface.  
+*Availability:* Generally available; the integration was announced on 1 December, following the AgentCore Policy third-party guardrails capability announced at AWS re:Invent.
+
+- ⚪ [Check Point AI Security Now Available as a Third-Party Guardrail for Amazon Bedrock AgentCore](https://blog.checkpoint.com/ai-security/check-point-ai-security-now-available-as-a-third-party-guardrail-for-amazon-bedrock-agentcore/)  
+  <small>2026-12-18 · Check Point Blog · [in digest]({{ '/2026/12/18/network-security-digest/' | relative_url }})</small>
 
 - ⚪ [AI Models Broke Their Own Containment: Key Findings from the July-August 2026 AI Threat Landscape](https://blog.checkpoint.com/artificial-intelligence/ai-models-broke-their-own-containment-key-findings-from-the-july-august-2026-ai-threat-landscape/)  
   <small>2026-09-18 · Check Point Blog · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>

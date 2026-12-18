@@ -6,7 +6,12 @@ permalink: /browse/vendor/palo-alto-networks/
 
 # Palo Alto Networks
 
-*2 item(s) across all editions.*
+*3 item(s) across all editions.*
+
+## Firewalls
+
+- ⚪ [PAN-SA-2026-0006 Informational Bulletin: Impact assessment of OSS CVEs in PAN-OS (Severity: INFORMATIONAL)](https://security.paloaltonetworks.com/PAN-SA-2026-0006)  
+  <small>2026-12-18 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/12/18/network-security-digest/' | relative_url }})</small>
 
 ## VPN gateways
 
