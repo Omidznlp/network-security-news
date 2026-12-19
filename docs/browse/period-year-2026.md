@@ -6,10 +6,12 @@ permalink: /browse/year/2026/
 
 # Year 2026
 
-*26 item(s) in this period.*
+*32 item(s) in this period.*
 
-## Cisco (18)
+## Cisco (19)
 
+- ⚪ [Do Your Agents’ MCP Servers Pass the New CIS Benchmark? Test Them With Our Open-Source Prober](https://blogs.cisco.com/security/do-your-agents-mcp-servers-pass-the-new-cis-benchmark-test-them-with-our-open-source-prober/)  
+  <small>2026-12-19 · Cisco Security Blog · [in digest]({{ '/2026/12/19/network-security-digest/' | relative_url }})</small>
 - 🔴 [Cisco Secure Firewall Adaptive Security Appliance, Secure Firewall Threat Defense, and Secure Firewall Management Center Software Hardening Release: September 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 - 🔴 [Cisco Zero-Day Highlights API Endpoint Authentication Issues](https://www.darkreading.com/vulnerabilities-threats/cisco-zero-day-api-endpoint-authentication-issues) — CVE-2026-76460 **[KEV]**  
@@ -60,12 +62,28 @@ permalink: /browse/year/2026/
 - ⚪ [When Security Operations Can’t Keep Up: 4 Ways Agentic Network Security Management Improves Security Operations](https://blog.checkpoint.com/hybrid-mesh/when-security-operations-cant-keep-up-4-ways-agentic-network-security-management-improves-security-operations/)  
   <small>2026-09-18 · Check Point Blog · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 
-## Palo Alto Networks (2)
+## Palo Alto Networks (5)
 
+- 🟡 [CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)](https://security.paloaltonetworks.com/CVE-2026-0340) — CVE-2026-0340  
+  <small>2026-12-19 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/12/19/network-security-digest/' | relative_url }})</small>
+- ⚪ [CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)](https://security.paloaltonetworks.com/CVE-2026-0339) — CVE-2026-0339  
+  <small>2026-12-19 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/12/19/network-security-digest/' | relative_url }})</small>
+- ⚪ [CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)](https://security.paloaltonetworks.com/CVE-2026-0332) — CVE-2026-0332  
+  <small>2026-12-19 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/12/19/network-security-digest/' | relative_url }})</small>
 - ⚪ [Defining the Standard for AI Security](https://www.paloaltonetworks.com/blog/2026/09/defining-the-standard-for-ai-security/)  
   <small>2026-09-18 · Palo Alto Networks Blog · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 - 🟡 [CVE-2026-0307 GlobalProtect App: Local Privilege Escalation Vulnerabilities (Severity: MEDIUM)](https://security.paloaltonetworks.com/CVE-2026-0307) — CVE-2026-0307  
   <small>2026-09-17 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/09/17/network-security-digest/' | relative_url }})</small>
+
+## Barracuda (1)
+
+- 🔴 [Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)](https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/) — CVE-2026-151754 **[KEV]**  
+  <small>2026-12-19 · Help Net Security · [in digest]({{ '/2026/12/19/network-security-digest/' | relative_url }})</small>
+
+## Multiple (1)
+
+- 🔴 [Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack)  
+  <small>2026-12-19 · Dark Reading · [in digest]({{ '/2026/12/19/network-security-digest/' | relative_url }})</small>
 
 ## Ubiquiti (1)
 

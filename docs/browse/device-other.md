@@ -6,7 +6,12 @@ permalink: /browse/device/other/
 
 # Other
 
-*8 item(s) across all editions.*
+*11 item(s) across all editions.*
+
+## Barracuda
+
+- 🔴 [Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)](https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/) — CVE-2026-151754 **[KEV]**  
+  <small>2026-12-19 · Help Net Security · [in digest]({{ '/2026/12/19/network-security-digest/' | relative_url }})</small>
 
 ## Check Point
 
@@ -15,6 +20,8 @@ permalink: /browse/device/other/
 
 ## Cisco
 
+- ⚪ [Do Your Agents’ MCP Servers Pass the New CIS Benchmark? Test Them With Our Open-Source Prober](https://blogs.cisco.com/security/do-your-agents-mcp-servers-pass-the-new-cis-benchmark-test-them-with-our-open-source-prober/)  
+  <small>2026-12-19 · Cisco Security Blog · [in digest]({{ '/2026/12/19/network-security-digest/' | relative_url }})</small>
 - 🟠 [Cisco Secure Email Gateway SQL Injection Vulnerability](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-inj-2bLVGmhX)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 - 🔴 [CVE-2026-76461: Critical Cisco Secure Email Gateway Vulnerability Exploited in the Wild](https://www.rapid7.com/blog/post/etr-cve-2026-76461-critical-cisco-secure-email-gateway-vulnerability-exploited-in-the-wild) — CVE-2026-76461 **[KEV]**  
@@ -23,6 +30,11 @@ permalink: /browse/device/other/
   <small>2026-09-17 · The Hacker News · [in digest]({{ '/2026/09/17/network-security-digest/' | relative_url }})</small>
 - 🟠 [Securing the unpatchable in an age of AI-driven vulnerabilities](https://blog.talosintelligence.com/securing-the-unpatchable-in-an-age-of-ai-driven-vulnerabilities/)  
   <small>2026-09-17 · Cisco Talos · [in digest]({{ '/2026/09/17/network-security-digest/' | relative_url }})</small>
+
+## Multiple
+
+- 🔴 [Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack)  
+  <small>2026-12-19 · Dark Reading · [in digest]({{ '/2026/12/19/network-security-digest/' | relative_url }})</small>
 
 ## Palo Alto Networks
 

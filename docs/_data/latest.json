@@ -1,99 +1,94 @@
 {
-  "date": "2026-09-18",
-  "url": "/2026/09/18/network-security-digest/",
-  "item_count": 20,
-  "critical_count": 4,
+  "date": "2026-12-19",
+  "url": "/2026/12/19/network-security-digest/",
+  "item_count": 6,
+  "critical_count": 2,
   "kev": [
-    "CVE-2026-76460"
+    "CVE-2026-151754"
   ],
-  "feeds_ok": 22,
-  "top_story_title": "Cisco ISE authentication bypass CVE-2026-76460 (CVSS 10.0) is on KEV with a 19 September deadline",
-  "top_story_summary": "Cisco has confirmed active exploitation of CVE-2026-76460, a maximum-severity authentication bypass in Cisco Identity Services Engine (ISE) and the ISE Passive Identity Connector (ISE-PIC). Cisco attributes it to insufficient authentication control on an API endpoint, which lets an unauthenticated, remote attacker bypass the web-based management interface and gain unauthorized access to the device. CISA added it to the Known Exploited Vulnerabilities catalogue on 2026-09-16 with a remediation due date of 2026-09-19 under BOD 26-04; ransomware use is listed as unknown.",
+  "feeds_ok": 23,
+  "top_story_title": "Barracuda Email Security Gateway command injection (CVE-2026-151754) exploited in the wild, KEV due 2026-12-20",
+  "top_story_summary": "Barracuda has confirmed exploitation of CVE-2026-151754, an OS command injection flaw in Email Security Gateway (ESG) appliances. Help Net Security reports the flaw carries a CVSS score of 9.2 and is reachable by an unauthenticated attacker through the appliance's own log files, by way of the web interface; successful exploitation gives root-level access to the appliance. Barracuda says it has \"identified exploitation activity affecting a limited number of ESG appliances\" and has not said how many customers were compromised. The fix shipped earlier the same week.",
   "top_actions": [
-    "Inventory every ISE and ISE-PIC node (including standby, PAN and MnT personas) with its running patch level, and apply the fixed release named in the Cisco advisory for CVE-2026-76460 - check the vendor advisory for the fixed release, it is not stated in these sources.",
-    "US federal agencies: the BOD 26-04 due date for CVE-2026-76460 is 2026-09-19. If you cannot meet it, follow CISA's instruction to apply vendor mitigations or discontinue use, and record the decision.",
-    "Remove the ISE administrative and API interfaces from any internet-facing or user-reachable path today; permit them only from a dedicated management VLAN or out-of-band network and jump hosts.",
-    "Assume pre-patch compromise on any ISE node that was reachable from an untrusted network: rotate admin credentials, API keys, pxGrid and node certificates, RADIUS/TACACS+ shared secrets and any ERS/OpenAPI service accounts after upgrading.",
-    "Review ISE for unexpected admin users, changed authorisation policies and profiles, new network device entries and modified shared secrets - a policy change is the quiet form of this compromise."
+    "Inventory every Barracuda ESG appliance, physical and virtual, with its running firmware level, and confirm each against the fixed release named in Barracuda's security advisory - do not assume automatic updates applied.",
+    "Apply Barracuda's fix for CVE-2026-151754 on an emergency change tonight; where the appliance cannot be fixed, follow the KEV instruction and discontinue use rather than leave it reachable.",
+    "Remove the ESG web/management interface from any internet-facing or untrusted interface and restrict it to a dedicated management VLAN or out-of-band network.",
+    "Assume pre-patch compromise: rotate local admin credentials, API keys, certificates and any mail-system or directory service accounts configured on the appliance - a compromise before the patch survives the upgrade.",
+    "Collect forensic evidence before and after the upgrade using off-box data, since attackers are deleting log entries locally; follow CISA's Forensics Triage Requirements referenced in the KEV entry."
   ],
   "executive_summary": [
-    "Cisco ISE CVE-2026-76460 (CVSS 10.0, unauthenticated authentication bypass on an API endpoint) is actively exploited and on CISA KEV with a 2026-09-19 due date - patch the identity platform first.",
-    "Cisco's September 2026 ASA/FTD/FMC hardening release states two of its flaws are already exploited, both in Firewall Management Center: a static credential issue and an authentication bypass.",
-    "Six further Cisco ASA/FTD advisories land at once - four denial of service (IKEv2 certificate, DTLS on 3100/4200, EIGRP, TCP DNS), one syslog CPU exhaustion, and an Object Group Search ACL bypass that lets blocked traffic through.",
-    "Check Point Security Management and Log Servers have a critical unauthenticated remote code execution as root, fixed via LivePatch, with no reported exploitation - this is the box that holds firewall policy.",
-    "Three ZDI advisories cover authenticated Cisco ISE flaws (CVE-2026-20176, CVE-2026-20211, CVE-2026-20235); they chain behind the auth bypass rather than standing alone.",
-    "No source in this window states a fixed version string. Take exact fixed releases from the vendor advisories, not from press coverage."
+    "CVE-2026-151754, an unauthenticated OS command injection in Barracuda Email Security Gateway (CVSS 9.2), is confirmed exploited and on the CISA KEV catalog with a 2026-12-20 due date - attackers gain root and delete log entries.",
+    "Dark Reading reports maximum-severity Cisco and Barracuda edge-device flaws under active attack and now KEV-listed, with the advice to patch or replace; the Cisco product and CVE are not named in the report.",
+    "Palo Alto Networks PSIRT published three medium-severity advisories for Idira PAM Self-Hosted - CVE-2026-0340 authenticated RCE, CVE-2026-0339 improper authorization in the Digital Vault, CVE-2026-0332 session fixation in SAML login - none with a fixed release stated in the feed.",
+    "No firewall, VPN gateway, router, switch, wireless or load-balancer advisory reached this 24-hour window beyond the edge-device exploitation reporting; eight items qualified out of 739 raw entries.",
+    "Both AI items are defensive: Cisco open-sourced an MCP server prober for the CIS MCP Server Benchmark, and Palo Alto Networks is folding Clutch Security's AI agent discovery and identity protection into Prisma AIRS and Idira."
   ],
   "key_actions": [
-    "**Cisco** \u2014 Confirm the running ASA, FTD and FMC versions against Cisco's fixed-release table in the hardening advisory - check the vendor advisory for the fixed release, no version is stated in this source.",
-    "**Cisco** \u2014 Patch FMC before the managed FTD devices, then upgrade firewalls in the change window, HA pair secondary first, and verify policy deploy afterwards.",
-    "**Cisco** \u2014 Patch ISE and ISE-PIC to the fixed release named in the Cisco advisory - check the vendor advisory for the fixed release.",
-    "**Cisco** \u2014 Meet or formally document the CISA BOD 26-04 due date of 2026-09-19 if you are in scope; otherwise apply vendor mitigations or discontinue use as the KEV entry instructs.",
-    "**Cisco** \u2014 Upgrade ISE to the fixed release stated in the Cisco advisory - check the vendor advisory for the fixed release.",
-    "**Cisco** \u2014 Before the upgrade, capture ISE logs and configuration for forensics; patching overwrites some of the evidence you would want later.",
-    "**Check Point** \u2014 Confirm LivePatch is enabled and has actually applied the fix on every Security Management Server and Log Server - verify the installed patch level rather than assuming the channel delivered it.",
-    "**Check Point** \u2014 Remove management server access from any untrusted or internet-facing network; SmartConsole and management traffic belong on a dedicated management VLAN or out-of-band network."
+    "**Barracuda** \u2014 Identify every ESG appliance from the asset inventory with its running firmware, and confirm each version against the fixed release in Barracuda's advisory.",
+    "**Barracuda** \u2014 Apply the fix on an emergency change window; where no fix path exists for the unit, follow the KEV instruction to discontinue use of the product rather than leave it reachable.",
+    "**Multiple** \u2014 Pull the current CISA KEV catalog and filter it against your asset inventory by vendor and model to establish which of your own devices are named, rather than working from the news report.",
+    "**Multiple** \u2014 For the Cisco side, read the matching Cisco security advisory for the affected release train and fixed version before scheduling anything - the fixed release is not stated in this report."
   ],
   "ai_defenses": [
     {
-      "vendor": "Check Point",
-      "solution": "Agentic network security management",
-      "what_it_does": "Check Point describes agentic AI taking on day-to-day security operations work in hybrid mesh environments, setting out four ways agentic network security management improves security operations where environments change faster than teams can manage them manually. The post describes the approach; it does not state a product name, release or availability date."
+      "vendor": "Cisco",
+      "solution": "Open-source MCP server prober for the CIS MCP Server Benchmark",
+      "what_it_does": "Cisco open sourced a tool that tests MCP servers for alignment with the CIS MCP Server Benchmark. The Cisco Security Blog post details the tool and how to use it."
     },
     {
       "vendor": "Palo Alto Networks",
-      "solution": "AI Application Security",
-      "what_it_does": "Palo Alto Networks describes its work on AI security and states it was named a Market Shaper in the 2026 September Gartner Emerging Market Quadrant for AI Application Security - Established Vendors. The collected text names no specific product, feature or capability detail."
+      "solution": "Clutch Security AI agent discovery and identity protection, to be integrated into Prisma AIRS and Idira",
+      "what_it_does": "Per SecurityWeek, Clutch Security's AI agent discovery and identity protection capabilities will be integrated into the Prisma AIRS and Idira platforms following the confirmed deal. The report gives no further capability detail and no integration date."
     }
   ],
   "headlines": [
     {
-      "title": "Cisco Secure Firewall Adaptive Security Appliance, Secure Firewall Threat Defense, and Secure Firewall Management Center Software Hardening Release: September 2026",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN",
-      "summary": "Cisco's September 2026 hardening release for ASA, FTD and FMC software fixes multiple internally found flaws, two of them already exploited in Firewall Management Center.",
+      "title": "Attackers exploit Barracuda ESG flaw to gain root access, delete log entries (CVE-2026-151754)",
+      "link": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+      "summary": "Barracuda confirms in-the-wild exploitation of CVE-2026-151754, an unauthenticated command injection in Email Security Gateway appliances that yields root and lets attackers delete log entries.",
       "relevance": "critical",
-      "vendor": "Cisco",
-      "source": "Cisco PSIRT"
+      "vendor": "Barracuda",
+      "source": "Help Net Security"
     },
     {
-      "title": "Cisco Zero-Day Highlights API Endpoint Authentication Issues",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/cisco-zero-day-api-endpoint-authentication-issues",
-      "summary": "CVE-2026-76460, a CVSS 10.0 authentication bypass on a Cisco ISE API endpoint, is on CISA's KEV list with a 2026-09-19 remediation deadline.",
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "summary": "CISA added maximum-severity Cisco and Barracuda edge-device flaws to the KEV catalog as exploitation continues, with the advice to patch or replace the affected appliances quickly.",
       "relevance": "critical",
-      "vendor": "Cisco",
+      "vendor": "Multiple",
       "source": "Dark Reading"
     },
     {
-      "title": "Cisco Warns of New Zero-Day ISE Auth Bypass (CVSS 10.0) Exploited in Active Attacks",
-      "link": "https://thehackernews.com/2026/09/cisco-warns-of-new-zero-day-ise-auth.html",
-      "summary": "Cisco confirms active exploitation of a maximum-severity ISE authentication bypass caused by insufficient authentication control on an API endpoint.",
-      "relevance": "critical",
-      "vendor": "Cisco",
-      "source": "The Hacker News"
+      "title": "CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)",
+      "link": "https://security.paloaltonetworks.com/CVE-2026-0340",
+      "summary": "Palo Alto Networks PSIRT discloses CVE-2026-0340, an authenticated remote code execution flaw in self-hosted Idira PAM, the platform that brokers privileged access to managed systems.",
+      "relevance": "medium",
+      "vendor": "Palo Alto Networks",
+      "source": "Palo Alto Networks PSIRT"
     },
     {
-      "title": "Critical Check Point Management Flaw Lets Unauthenticated Attackers Run Code as Root",
-      "link": "https://thehackernews.com/2026/09/critical-check-point-management-server.html",
-      "summary": "Check Point Security Management and Log Servers accept unauthenticated network requests that run code as root; a LivePatch fix is out with no reported exploitation.",
-      "relevance": "critical",
-      "vendor": "Check Point",
-      "source": "The Hacker News"
+      "title": "Do Your Agents\u2019 MCP Servers Pass the New CIS Benchmark? Test Them With Our Open-Source Prober",
+      "link": "https://blogs.cisco.com/security/do-your-agents-mcp-servers-pass-the-new-cis-benchmark-test-them-with-our-open-source-prober/",
+      "summary": "Cisco open-sourced a prober that tests MCP servers for alignment with the new CIS MCP Server Benchmark, giving teams exposing agent tooling a way to check it.",
+      "relevance": "watch",
+      "vendor": "Cisco",
+      "source": "Cisco Security Blog"
     },
     {
-      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software IKEv2 Certificate Authentication Denial of Service Vulnerability",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-ikev2cert-dos-uWyc2xtv",
-      "summary": "An unauthenticated attacker can crash Cisco ASA and FTD firewalls by starting an IKEv2 VPN connection with a crafted certificate, and Cisco states there is no workaround.",
-      "relevance": "high",
-      "vendor": "Cisco",
-      "source": "Cisco PSIRT"
+      "title": "CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)",
+      "link": "https://security.paloaltonetworks.com/CVE-2026-0339",
+      "summary": "A second Palo Alto Networks advisory reports improper authorization in the Digital Vault component of Idira PAM Self-Hosted (CVE-2026-0339, medium severity).",
+      "relevance": "watch",
+      "vendor": "Palo Alto Networks",
+      "source": "Palo Alto Networks PSIRT"
     },
     {
-      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software for Secure Firewall 3100 and 4200 Series DTLS Denial of Service Vulnerability",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-dtls-dos-Kp57HkyO",
-      "summary": "Crafted DTLS traffic reloads Cisco Secure Firewall 3100 and 4200 Series appliances running ASA or FTD software; Cisco states workarounds exist.",
-      "relevance": "high",
-      "vendor": "Cisco",
-      "source": "Cisco PSIRT"
+      "title": "CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)",
+      "link": "https://security.paloaltonetworks.com/CVE-2026-0332",
+      "summary": "Palo Alto Networks reports a session fixation flaw in Idira PAM Self-Hosted SAML login (CVE-2026-0332), which matters wherever SSO fronts privileged access to network gear.",
+      "relevance": "watch",
+      "vendor": "Palo Alto Networks",
+      "source": "Palo Alto Networks PSIRT"
     }
   ]
 }
