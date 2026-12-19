@@ -6,7 +6,7 @@ permalink: /browse/ai-defenses/
 
 # Vendor AI defences
 
-*3 vendor AI capability announcement(s), all editions.*
+*4 vendor AI capability announcement(s), all editions.*
 
 What the network vendors have shipped to answer AI-era threats: AI security products and features, AI-assisted detection, guardrails for AI running on network gear, and vendor guidance for defending against AI-enabled attacks.
 
@@ -24,6 +24,18 @@ Check Point describes agentic AI taking on day-to-day security operations work i
 
 - ⚪ [When Security Operations Can’t Keep Up: 4 Ways Agentic Network Security Management Improves Security Operations](https://blog.checkpoint.com/hybrid-mesh/when-security-operations-cant-keep-up-4-ways-agentic-network-security-management-improves-security-operations/)  
   <small>2026-09-18 · Check Point Blog · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
+
+## Cisco (1)
+
+### Open-source MCP server prober for the CIS MCP Server Benchmark
+
+Cisco open sourced a tool that tests MCP servers for alignment with the CIS MCP Server Benchmark. The Cisco Security Blog post details the tool and how to use it.
+
+*Defends against:* Insecure or unreviewed MCP servers, the interface through which AI agents reach real systems - including network management tooling and the credentials it holds.  
+*Availability:* announced, open source
+
+- ⚪ [Do Your Agents’ MCP Servers Pass the New CIS Benchmark? Test Them With Our Open-Source Prober](https://blogs.cisco.com/security/do-your-agents-mcp-servers-pass-the-new-cis-benchmark-test-them-with-our-open-source-prober/)  
+  <small>2026-12-19 · Cisco Security Blog · [in digest]({{ '/2026/12/19/network-security-digest/' | relative_url }})</small>
 
 ## Palo Alto Networks (1)
 

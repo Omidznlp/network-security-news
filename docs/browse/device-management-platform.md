@@ -6,7 +6,7 @@ permalink: /browse/device/management-platform/
 
 # Management platforms
 
-*11 item(s) across all editions.*
+*14 item(s) across all editions.*
 
 ## Check Point
 
@@ -35,6 +35,15 @@ permalink: /browse/device/management-platform/
   <small>2026-09-18 · Zero Day Initiative · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 - 🟠 [ZDI-26-709: Cisco Secure Firewall Management Center CommandSinkRmi Deserialization of Untrusted Data Remote Code Execution Vulnerability](http://www.zerodayinitiative.com/advisories/ZDI-26-709/) — CVE-2026-20242  
   <small>2026-09-17 · Zero Day Initiative · [in digest]({{ '/2026/09/17/network-security-digest/' | relative_url }})</small>
+
+## Palo Alto Networks
+
+- 🟡 [CVE-2026-0340 Idira PAM Self-Hosted: Authenticated Remote Code Execution (Severity: MEDIUM)](https://security.paloaltonetworks.com/CVE-2026-0340) — CVE-2026-0340  
+  <small>2026-12-19 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/12/19/network-security-digest/' | relative_url }})</small>
+- ⚪ [CVE-2026-0339 Idira PAM Self-Hosted - Digital Vault: Improper Authorization (Severity: MEDIUM)](https://security.paloaltonetworks.com/CVE-2026-0339) — CVE-2026-0339  
+  <small>2026-12-19 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/12/19/network-security-digest/' | relative_url }})</small>
+- ⚪ [CVE-2026-0332 Idira PAM Self-Hosted: Session Fixation Vulnerability in SAML Login (Severity: MEDIUM)](https://security.paloaltonetworks.com/CVE-2026-0332) — CVE-2026-0332  
+  <small>2026-12-19 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/12/19/network-security-digest/' | relative_url }})</small>
 
 
 <p><a href="{{ "/" | relative_url }}">← All editions</a> · <a href="{{ "/browse/" | relative_url }}">Browse index</a></p>
