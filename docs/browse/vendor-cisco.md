@@ -6,7 +6,7 @@ permalink: /browse/vendor/cisco/
 
 # Cisco
 
-*18 item(s) across all editions.*
+*22 item(s) across all editions.*
 
 ## Firewalls
 
@@ -43,6 +43,15 @@ permalink: /browse/vendor/cisco/
 - 🟠 [Cisco IOS XR Software Security Hardening Release: September 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-iosxr-qg64NcM)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 
+## SD-WAN / SASE
+
+- 🟡 [AI Agents Don’t Clock Out: Rethinking Credentials for Every Action](https://blogs.cisco.com/security/rethinking-credentials-for-every-action/)  
+  <small>2026-12-22 · Cisco Security Blog · [in digest]({{ '/2026/12/22/network-security-digest/' | relative_url }})</small>
+- ⚪ [As Human Clicks Expand to Agent Swarms, How Must SASE Transform?](https://blogs.cisco.com/security/as-human-clicks-expand-to-agent-swarms-how-must-sase-transform/)  
+  <small>2026-12-22 · Cisco Security Blog · [in digest]({{ '/2026/12/22/network-security-digest/' | relative_url }})</small>
+- ⚪ [Two Pressures on SASE Edge Trust — AI-Speed Exploits and the Post-Quantum Shift](https://blogs.cisco.com/security/ai-speed-exploits-and-the-post-quantum-shift/)  
+  <small>2026-12-22 · Cisco Security Blog · [in digest]({{ '/2026/12/22/network-security-digest/' | relative_url }})</small>
+
 ## Management platforms
 
 - 🔴 [Cisco Secure Firewall Adaptive Security Appliance, Secure Firewall Threat Defense, and Secure Firewall Management Center Software Hardening Release: September 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN)  
@@ -62,6 +71,8 @@ permalink: /browse/vendor/cisco/
 
 ## Other
 
+- 🟠 [Vulnerabilities in nginx Affecting Cisco Products: November 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s) — CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634  
+  <small>2026-12-22 · Cisco PSIRT · [in digest]({{ '/2026/12/22/network-security-digest/' | relative_url }})</small>
 - 🟠 [Cisco Secure Email Gateway SQL Injection Vulnerability](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-inj-2bLVGmhX)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 - 🔴 [CVE-2026-76461: Critical Cisco Secure Email Gateway Vulnerability Exploited in the Wild](https://www.rapid7.com/blog/post/etr-cve-2026-76461-critical-cisco-secure-email-gateway-vulnerability-exploited-in-the-wild) — CVE-2026-76461 **[KEV]**  

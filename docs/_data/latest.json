@@ -1,99 +1,101 @@
 {
-  "date": "2026-09-18",
-  "url": "/2026/09/18/network-security-digest/",
-  "item_count": 20,
-  "critical_count": 4,
-  "kev": [
-    "CVE-2026-76460"
-  ],
-  "feeds_ok": 22,
-  "top_story_title": "Cisco ISE authentication bypass CVE-2026-76460 (CVSS 10.0) is on KEV with a 19 September deadline",
-  "top_story_summary": "Cisco has confirmed active exploitation of CVE-2026-76460, a maximum-severity authentication bypass in Cisco Identity Services Engine (ISE) and the ISE Passive Identity Connector (ISE-PIC). Cisco attributes it to insufficient authentication control on an API endpoint, which lets an unauthenticated, remote attacker bypass the web-based management interface and gain unauthorized access to the device. CISA added it to the Known Exploited Vulnerabilities catalogue on 2026-09-16 with a remediation due date of 2026-09-19 under BOD 26-04; ransomware use is listed as unknown.",
+  "date": "2026-12-22",
+  "url": "/2026/12/22/network-security-digest/",
+  "item_count": 9,
+  "critical_count": 1,
+  "kev": [],
+  "feeds_ok": 23,
+  "top_story_title": "Ivanti takes ITSM cloud offline after credential database accessed; stolen credentials already used against customers",
+  "top_story_summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday in response to an attack that first affected its Washington (WAZ) data center region. In a customer advisory the company said attackers accessed a database of credentials that customers had shared with the platform, and that harvested credentials have since been used against a limited number of customer environments. Partner Nomios UK observed them in use, and at least one customer environment was successfully accessed, including access to Microsoft 365.",
   "top_actions": [
-    "Inventory every ISE and ISE-PIC node (including standby, PAN and MnT personas) with its running patch level, and apply the fixed release named in the Cisco advisory for CVE-2026-76460 - check the vendor advisory for the fixed release, it is not stated in these sources.",
-    "US federal agencies: the BOD 26-04 due date for CVE-2026-76460 is 2026-09-19. If you cannot meet it, follow CISA's instruction to apply vendor mitigations or discontinue use, and record the decision.",
-    "Remove the ISE administrative and API interfaces from any internet-facing or user-reachable path today; permit them only from a dedicated management VLAN or out-of-band network and jump hosts.",
-    "Assume pre-patch compromise on any ISE node that was reachable from an untrusted network: rotate admin credentials, API keys, pxGrid and node certificates, RADIUS/TACACS+ shared secrets and any ERS/OpenAPI service accounts after upgrading.",
-    "Review ISE for unexpected admin users, changed authorisation policies and profiles, new network device entries and modified shared secrets - a policy change is the quiet form of this compromise."
+    "Treat every credential ever shared with Ivanti cloud ITSM as compromised: rotate device local admin accounts, RADIUS/TACACS+ service accounts, SNMPv3 credentials, API tokens and VPN pre-shared keys that the platform held.",
+    "In Entra ID, revoke client secrets and certificates on service principals and application integrations associated with Ivanti apps, then re-issue with least privilege and short lifetimes.",
+    "Review Entra ID sign-in and service-principal audit logs from December 19, 2026 onward for authentication from unexpected ASNs or new consent grants on Ivanti-linked applications.",
+    "Check firewall, VPN and controller logs for admin logins using accounts stored in ITSM, and for configuration changes made outside your change window.",
+    "Remove management access (HTTPS/SSH/API) from untrusted interfaces and enforce phishing-resistant MFA on all administrative and VPN accounts, so a stolen static credential alone is not sufficient."
   ],
   "executive_summary": [
-    "Cisco ISE CVE-2026-76460 (CVSS 10.0, unauthenticated authentication bypass on an API endpoint) is actively exploited and on CISA KEV with a 2026-09-19 due date - patch the identity platform first.",
-    "Cisco's September 2026 ASA/FTD/FMC hardening release states two of its flaws are already exploited, both in Firewall Management Center: a static credential issue and an authentication bypass.",
-    "Six further Cisco ASA/FTD advisories land at once - four denial of service (IKEv2 certificate, DTLS on 3100/4200, EIGRP, TCP DNS), one syslog CPU exhaustion, and an Object Group Search ACL bypass that lets blocked traffic through.",
-    "Check Point Security Management and Log Servers have a critical unauthenticated remote code execution as root, fixed via LivePatch, with no reported exploitation - this is the box that holds firewall policy.",
-    "Three ZDI advisories cover authenticated Cisco ISE flaws (CVE-2026-20176, CVE-2026-20211, CVE-2026-20235); they chain behind the auth bypass rather than standing alone.",
-    "No source in this window states a fixed version string. Take exact fixed releases from the vendor advisories, not from press coverage."
+    "Ivanti suspended all cloud ITSM environments after attackers accessed a database of customer-shared credentials; those credentials have already been used against customer environments, including Microsoft 365 access, so rotate anything your network devices shared with the platform.",
+    "Microsoft tracks the Ivanti activity as Storm-3429 and describes it as AI-assisted, targeting Ivanti service principals and Entra ID application integrations since December 19, 2026.",
+    "Cisco issued an advisory for five critical nginx remote code execution CVEs affecting Cisco products; nginx has fixed them in 1.31.9 mainline and 1.30.7 stable, but Cisco has not yet enumerated affected products or fixed Cisco releases.",
+    "OpenWrt 25.12.7 fixes a 13-year-old pre-authentication root command execution flaw in uhttpd, the default web server behind LuCI; the default firewall blocks internet access to it, so LAN-side and WAN-exposed management are the exposure to check.",
+    "No confirmed exploitation of a network appliance vulnerability in this window - the pressure is on the management and identity planes."
   ],
   "key_actions": [
-    "**Cisco** \u2014 Confirm the running ASA, FTD and FMC versions against Cisco's fixed-release table in the hardening advisory - check the vendor advisory for the fixed release, no version is stated in this source.",
-    "**Cisco** \u2014 Patch FMC before the managed FTD devices, then upgrade firewalls in the change window, HA pair secondary first, and verify policy deploy afterwards.",
-    "**Cisco** \u2014 Patch ISE and ISE-PIC to the fixed release named in the Cisco advisory - check the vendor advisory for the fixed release.",
-    "**Cisco** \u2014 Meet or formally document the CISA BOD 26-04 due date of 2026-09-19 if you are in scope; otherwise apply vendor mitigations or discontinue use as the KEV entry instructs.",
-    "**Cisco** \u2014 Upgrade ISE to the fixed release stated in the Cisco advisory - check the vendor advisory for the fixed release.",
-    "**Cisco** \u2014 Before the upgrade, capture ISE logs and configuration for forensics; patching overwrites some of the evidence you would want later.",
-    "**Check Point** \u2014 Confirm LivePatch is enabled and has actually applied the fix on every Security Management Server and Log Server - verify the installed patch level rather than assuming the channel delivered it.",
-    "**Check Point** \u2014 Remove management server access from any untrusted or internet-facing network; SmartConsole and management traffic belong on a dedicated management VLAN or out-of-band network."
+    "**Ivanti** \u2014 Enumerate every credential your organisation entered into or shared with Ivanti cloud ITSM, including those in tickets, discovery integrations and connectors, and rotate all of them.",
+    "**Ivanti** \u2014 Rotate device local admin credentials, API keys, certificates and VPN pre-shared keys on any appliance whose credential the platform held.",
+    "**Ivanti** \u2014 List all service principals and enterprise applications in your Entra ID tenant associated with Ivanti, and record their granted permissions.",
+    "**Ivanti** \u2014 Revoke and reissue client secrets and certificates on those service principals; cut any permission beyond what the integration demonstrably needs.",
+    "**Ivanti** \u2014 Force password reset and revoke refresh tokens for any Microsoft 365 account whose credential was shared with ITSM.",
+    "**Ivanti** \u2014 Rotate network-device credentials held by the platform, then verify each device's configuration against a known-good export.",
+    "**Cisco** \u2014 Subscribe to the Cisco advisory (cisco-sa-nginx-nov-2026) and re-check it: the affected-product table and fixed Cisco releases are not yet published, so check the vendor advisory for the fixed release before planning any upgrade.",
+    "**Cisco** \u2014 Meanwhile inventory which Cisco appliances in your estate expose an HTTP/HTTPS management or portal interface, and confirm none of them is reachable from an untrusted or internet-facing interface."
   ],
   "ai_defenses": [
     {
-      "vendor": "Check Point",
-      "solution": "Agentic network security management",
-      "what_it_does": "Check Point describes agentic AI taking on day-to-day security operations work in hybrid mesh environments, setting out four ways agentic network security management improves security operations where environments change faster than teams can manage them manually. The post describes the approach; it does not state a product name, release or availability date."
+      "vendor": "Cisco",
+      "solution": "Cisco SASE - action-level authorization",
+      "what_it_does": "The post argues that reusable standing credentials for AI agents are risky and describes action-level authorization as the fix, stating how Cisco SASE addresses it. No release or availability date is given."
     },
     {
-      "vendor": "Palo Alto Networks",
-      "solution": "AI Application Security",
-      "what_it_does": "Palo Alto Networks describes its work on AI security and states it was named a Market Shaper in the 2026 September Gartner Emerging Market Quadrant for AI Application Security - Established Vendors. The collected text names no specific product, feature or capability detail."
+      "vendor": "Cisco",
+      "solution": "Secure Access Service Edge (SASE) - vendor approach to agent swarms",
+      "what_it_does": "A vendor discussion of how SASE must transform as human clicks give way to AI agent swarms, where a single instruction to an agent becomes dozens of parallel requests. No product or feature is named."
+    },
+    {
+      "vendor": "Cisco",
+      "solution": "SASE edge trust - vendor approach to AI-speed exploitation and post-quantum migration",
+      "what_it_does": "A vendor position on two pressures on SASE trust: faster vulnerability detection and exploitation via frontier AI models, and the shift to post-quantum cryptography. No product or availability date is stated."
     }
   ],
   "headlines": [
     {
-      "title": "Cisco Secure Firewall Adaptive Security Appliance, Secure Firewall Threat Defense, and Secure Firewall Management Center Software Hardening Release: September 2026",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN",
-      "summary": "Cisco's September 2026 hardening release for ASA, FTD and FMC software fixes multiple internally found flaws, two of them already exploited in Firewall Management Center.",
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "summary": "Ivanti suspended all cloud ITSM environments after an attack on its Washington data center region, and stolen credentials have already been used against customer environments.",
       "relevance": "critical",
-      "vendor": "Cisco",
-      "source": "Cisco PSIRT"
+      "vendor": "Ivanti",
+      "source": "BleepingComputer"
     },
     {
-      "title": "Cisco Zero-Day Highlights API Endpoint Authentication Issues",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/cisco-zero-day-api-endpoint-authentication-issues",
-      "summary": "CVE-2026-76460, a CVSS 10.0 authentication bypass on a Cisco ISE API endpoint, is on CISA's KEV list with a 2026-09-19 remediation deadline.",
-      "relevance": "critical",
-      "vendor": "Cisco",
-      "source": "Dark Reading"
-    },
-    {
-      "title": "Cisco Warns of New Zero-Day ISE Auth Bypass (CVSS 10.0) Exploited in Active Attacks",
-      "link": "https://thehackernews.com/2026/09/cisco-warns-of-new-zero-day-ise-auth.html",
-      "summary": "Cisco confirms active exploitation of a maximum-severity ISE authentication bypass caused by insufficient authentication control on an API endpoint.",
-      "relevance": "critical",
-      "vendor": "Cisco",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "summary": "Microsoft attributes abuse of Ivanti application credentials to Storm-3429, an AI-assisted campaign targeting Ivanti service principals in Entra ID tenants since December 19, 2026.",
+      "relevance": "high",
+      "vendor": "Ivanti",
       "source": "The Hacker News"
     },
     {
-      "title": "Critical Check Point Management Flaw Lets Unauthenticated Attackers Run Code as Root",
-      "link": "https://thehackernews.com/2026/09/critical-check-point-management-server.html",
-      "summary": "Check Point Security Management and Log Servers accept unauthenticated network requests that run code as root; a LivePatch fix is out with no reported exploitation.",
-      "relevance": "critical",
-      "vendor": "Check Point",
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+      "summary": "Ivanti's customer advisory confirms attackers reached a database of credentials customers shared with cloud ITSM and used them to access Microsoft 365 in a limited number of environments.",
+      "relevance": "high",
+      "vendor": "Ivanti",
       "source": "The Hacker News"
     },
     {
-      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software IKEv2 Certificate Authentication Denial of Service Vulnerability",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-ikev2cert-dos-uWyc2xtv",
-      "summary": "An unauthenticated attacker can crash Cisco ASA and FTD firewalls by starting an IKEv2 VPN connection with a crafted certificate, and Cisco states there is no workaround.",
+      "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s",
+      "summary": "Cisco is assessing five critical nginx remote code execution flaws that affect Cisco products; nginx fixed them in 1.31.9 mainline and 1.30.7 stable.",
       "relevance": "high",
       "vendor": "Cisco",
       "source": "Cisco PSIRT"
     },
     {
-      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software for Secure Firewall 3100 and 4200 Series DTLS Denial of Service Vulnerability",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-dtls-dos-Kp57HkyO",
-      "summary": "Crafted DTLS traffic reloads Cisco Secure Firewall 3100 and 4200 Series appliances running ASA or FTD software; Cisco states workarounds exist.",
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "summary": "OpenWrt 25.12.7 fixes a 13-year-old uhttpd flaw that lets anyone who can reach a router's web interface run commands as root without authenticating.",
       "relevance": "high",
-      "vendor": "Cisco",
-      "source": "Cisco PSIRT"
+      "vendor": "OpenWrt",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+      "link": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+      "summary": "Additional reporting on the Ivanti ITSM cloud shutdown confirms harvested credentials were turned against customer environments and succeeded in at least one case.",
+      "relevance": "medium",
+      "vendor": "Ivanti",
+      "source": "SecurityWeek"
     }
   ]
 }
