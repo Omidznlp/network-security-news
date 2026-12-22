@@ -6,10 +6,18 @@ permalink: /browse/year/2026/
 
 # Year 2026
 
-*26 item(s) in this period.*
+*35 item(s) in this period.*
 
-## Cisco (18)
+## Cisco (22)
 
+- 🟠 [Vulnerabilities in nginx Affecting Cisco Products: November 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s) — CVE-2026-113425, CVE-2026-121810, CVE-2026-123007, CVE-2026-123633, CVE-2026-123634  
+  <small>2026-12-22 · Cisco PSIRT · [in digest]({{ '/2026/12/22/network-security-digest/' | relative_url }})</small>
+- 🟡 [AI Agents Don’t Clock Out: Rethinking Credentials for Every Action](https://blogs.cisco.com/security/rethinking-credentials-for-every-action/)  
+  <small>2026-12-22 · Cisco Security Blog · [in digest]({{ '/2026/12/22/network-security-digest/' | relative_url }})</small>
+- ⚪ [As Human Clicks Expand to Agent Swarms, How Must SASE Transform?](https://blogs.cisco.com/security/as-human-clicks-expand-to-agent-swarms-how-must-sase-transform/)  
+  <small>2026-12-22 · Cisco Security Blog · [in digest]({{ '/2026/12/22/network-security-digest/' | relative_url }})</small>
+- ⚪ [Two Pressures on SASE Edge Trust — AI-Speed Exploits and the Post-Quantum Shift](https://blogs.cisco.com/security/ai-speed-exploits-and-the-post-quantum-shift/)  
+  <small>2026-12-22 · Cisco Security Blog · [in digest]({{ '/2026/12/22/network-security-digest/' | relative_url }})</small>
 - 🔴 [Cisco Secure Firewall Adaptive Security Appliance, Secure Firewall Threat Defense, and Secure Firewall Management Center Software Hardening Release: September 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 - 🔴 [Cisco Zero-Day Highlights API Endpoint Authentication Issues](https://www.darkreading.com/vulnerabilities-threats/cisco-zero-day-api-endpoint-authentication-issues) — CVE-2026-76460 **[KEV]**  
@@ -60,12 +68,28 @@ permalink: /browse/year/2026/
 - ⚪ [When Security Operations Can’t Keep Up: 4 Ways Agentic Network Security Management Improves Security Operations](https://blog.checkpoint.com/hybrid-mesh/when-security-operations-cant-keep-up-4-ways-agentic-network-security-management-improves-security-operations/)  
   <small>2026-09-18 · Check Point Blog · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 
+## Ivanti (4)
+
+- 🔴 [Ivanti shuts down ITSM cloud services after AI-driven cyberattack](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/)  
+  <small>2026-12-22 · BleepingComputer · [in digest]({{ '/2026/12/22/network-security-digest/' | relative_url }})</small>
+- 🟠 [Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign](https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html)  
+  <small>2026-12-22 · The Hacker News · [in digest]({{ '/2026/12/22/network-security-digest/' | relative_url }})</small>
+- 🟠 [Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365](https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html)  
+  <small>2026-12-22 · The Hacker News · [in digest]({{ '/2026/12/22/network-security-digest/' | relative_url }})</small>
+- 🟡 [Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack](https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/)  
+  <small>2026-12-22 · SecurityWeek · [in digest]({{ '/2026/12/22/network-security-digest/' | relative_url }})</small>
+
 ## Palo Alto Networks (2)
 
 - ⚪ [Defining the Standard for AI Security](https://www.paloaltonetworks.com/blog/2026/09/defining-the-standard-for-ai-security/)  
   <small>2026-09-18 · Palo Alto Networks Blog · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 - 🟡 [CVE-2026-0307 GlobalProtect App: Local Privilege Escalation Vulnerabilities (Severity: MEDIUM)](https://security.paloaltonetworks.com/CVE-2026-0307) — CVE-2026-0307  
   <small>2026-09-17 · Palo Alto Networks PSIRT · [in digest]({{ '/2026/09/17/network-security-digest/' | relative_url }})</small>
+
+## OpenWrt (1)
+
+- 🟠 [OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access](https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html)  
+  <small>2026-12-22 · The Hacker News · [in digest]({{ '/2026/12/22/network-security-digest/' | relative_url }})</small>
 
 ## Ubiquiti (1)
 
