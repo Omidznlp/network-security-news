@@ -6,10 +6,12 @@ permalink: /browse/vendor/cisco/
 
 # Cisco
 
-*18 item(s) across all editions.*
+*21 item(s) across all editions.*
 
 ## Firewalls
 
+- ⚪ [From NemesIIS to the Next Threat: Cisco’s Approach to proactive defense](https://blogs.cisco.com/security/ciscos-approach-to-proactive-defense/)  
+  <small>2026-12-23 · Cisco Security Blog · [in digest]({{ '/2026/12/23/network-security-digest/' | relative_url }})</small>
 - 🔴 [Cisco Secure Firewall Adaptive Security Appliance, Secure Firewall Threat Defense, and Secure Firewall Management Center Software Hardening Release: September 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 - 🟠 [Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software IKEv2 Certificate Authentication Denial of Service Vulnerability](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-ikev2cert-dos-uWyc2xtv)  
@@ -35,6 +37,8 @@ permalink: /browse/vendor/cisco/
 
 ## VPN gateways
 
+- ⚪ [Cisco Secure Access Post-Quantum Cryptography (PQC) Readiness](https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness/)  
+  <small>2026-12-23 · Cisco Security Blog · [in digest]({{ '/2026/12/23/network-security-digest/' | relative_url }})</small>
 - 🟠 [Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software IKEv2 Certificate Authentication Denial of Service Vulnerability](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-ikev2cert-dos-uWyc2xtv)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 
@@ -42,6 +46,11 @@ permalink: /browse/vendor/cisco/
 
 - 🟠 [Cisco IOS XR Software Security Hardening Release: September 2026](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-iosxr-qg64NcM)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
+
+## SD-WAN / SASE
+
+- ⚪ [Cisco Secure Access Post-Quantum Cryptography (PQC) Readiness](https://blogs.cisco.com/security/cisco-secure-access-post-quantum-cryptography-readiness/)  
+  <small>2026-12-23 · Cisco Security Blog · [in digest]({{ '/2026/12/23/network-security-digest/' | relative_url }})</small>
 
 ## Management platforms
 
@@ -62,6 +71,8 @@ permalink: /browse/vendor/cisco/
 
 ## Other
 
+- ⚪ [The Exploitation Gap Is Widening — What 2027 Likely Holds](https://blogs.cisco.com/security/the-exploitation-gap-is-widening/)  
+  <small>2026-12-23 · Cisco Security Blog · [in digest]({{ '/2026/12/23/network-security-digest/' | relative_url }})</small>
 - 🟠 [Cisco Secure Email Gateway SQL Injection Vulnerability](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-inj-2bLVGmhX)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 - 🔴 [CVE-2026-76461: Critical Cisco Secure Email Gateway Vulnerability Exploited in the Wild](https://www.rapid7.com/blog/post/etr-cve-2026-76461-critical-cisco-secure-email-gateway-vulnerability-exploited-in-the-wild) — CVE-2026-76461 **[KEV]**  
