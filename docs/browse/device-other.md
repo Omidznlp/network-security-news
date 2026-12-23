@@ -6,7 +6,7 @@ permalink: /browse/device/other/
 
 # Other
 
-*8 item(s) across all editions.*
+*11 item(s) across all editions.*
 
 ## Check Point
 
@@ -15,6 +15,8 @@ permalink: /browse/device/other/
 
 ## Cisco
 
+- ⚪ [The Exploitation Gap Is Widening — What 2027 Likely Holds](https://blogs.cisco.com/security/the-exploitation-gap-is-widening/)  
+  <small>2026-12-23 · Cisco Security Blog · [in digest]({{ '/2026/12/23/network-security-digest/' | relative_url }})</small>
 - 🟠 [Cisco Secure Email Gateway SQL Injection Vulnerability](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-inj-2bLVGmhX)  
   <small>2026-09-18 · Cisco PSIRT · [in digest]({{ '/2026/09/18/network-security-digest/' | relative_url }})</small>
 - 🔴 [CVE-2026-76461: Critical Cisco Secure Email Gateway Vulnerability Exploited in the Wild](https://www.rapid7.com/blog/post/etr-cve-2026-76461-critical-cisco-secure-email-gateway-vulnerability-exploited-in-the-wild) — CVE-2026-76461 **[KEV]**  
@@ -23,6 +25,13 @@ permalink: /browse/device/other/
   <small>2026-09-17 · The Hacker News · [in digest]({{ '/2026/09/17/network-security-digest/' | relative_url }})</small>
 - 🟠 [Securing the unpatchable in an age of AI-driven vulnerabilities](https://blog.talosintelligence.com/securing-the-unpatchable-in-an-age-of-ai-driven-vulnerabilities/)  
   <small>2026-09-17 · Cisco Talos · [in digest]({{ '/2026/09/17/network-security-digest/' | relative_url }})</small>
+
+## Ivanti
+
+- 🟡 [AI-driven attack forces Ivanti to shut down its cloud ITSM platform](https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/)  
+  <small>2026-12-23 · Help Net Security · [in digest]({{ '/2026/12/23/network-security-digest/' | relative_url }})</small>
+- 🟡 [Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created](https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html)  
+  <small>2026-12-23 · The Hacker News · [in digest]({{ '/2026/12/23/network-security-digest/' | relative_url }})</small>
 
 ## Palo Alto Networks
 
