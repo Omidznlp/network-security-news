@@ -14,6 +14,7 @@ Pick a vendor, or browse by device type.
 - [Cisco]({{ '/browse/vendor/cisco/' | relative_url }}) (18) <small>Firewalls, Management platforms, Other, Routers, VPN gateways</small>
 - [Palo Alto Networks]({{ '/browse/vendor/palo-alto-networks/' | relative_url }}) (2) <small>Other, VPN gateways</small>
 - [Ubiquiti]({{ '/browse/vendor/ubiquiti/' | relative_url }}) (1) <small>Other</small>
+- [wolfSSL]({{ '/browse/vendor/wolfssl/' | relative_url }}) (1) <small>Other</small>
 
 ## By topic
 
@@ -22,8 +23,8 @@ Pick a vendor, or browse by device type.
 
 ## By period
 
-- [This week]({{ '/browse/week/2026-W38/' | relative_url }}) (26)
-- [September]({{ '/browse/month/2026-09/' | relative_url }}) (26)
+- [This week]({{ '/browse/week/2026-W52/' | relative_url }}) (1)
+- [December]({{ '/browse/month/2026-12/' | relative_url }}) (1)
 - [Full archive by week, month and year]({{ '/browse/archive/' | relative_url }})
 
 ## By device type
@@ -32,6 +33,6 @@ Pick a vendor, or browse by device type.
 - [VPN gateways]({{ '/browse/device/vpn-gateway/' | relative_url }}) (2) <small>Cisco, Palo Alto Networks</small>
 - [Routers]({{ '/browse/device/router/' | relative_url }}) (1) <small>Cisco</small>
 - [Management platforms]({{ '/browse/device/management-platform/' | relative_url }}) (11) <small>Check Point, Cisco</small>
-- [Other]({{ '/browse/device/other/' | relative_url }}) (8) <small>Check Point, Cisco, Palo Alto Networks, Ubiquiti</small>
+- [Other]({{ '/browse/device/other/' | relative_url }}) (9) <small>Check Point, Cisco, Palo Alto Networks, Ubiquiti, Wolfssl</small>
 
 <p><a href="{{ "/" | relative_url }}">← All editions</a> · <a href="{{ "/browse/" | relative_url }}">Browse index</a></p>
