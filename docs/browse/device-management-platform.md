@@ -6,7 +6,12 @@ permalink: /browse/device/management-platform/
 
 # Management platforms
 
-*11 item(s) across all editions.*
+*12 item(s) across all editions.*
+
+## Cacti
+
+- 🟠 [Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups](https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html)  
+  <small>2026-12-28 · The Hacker News · [in digest]({{ '/2026/12/28/network-security-digest/' | relative_url }})</small>
 
 ## Check Point
 
