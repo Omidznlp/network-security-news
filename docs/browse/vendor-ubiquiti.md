@@ -6,7 +6,22 @@ permalink: /browse/vendor/ubiquiti/
 
 # Ubiquiti
 
-*1 item(s) across all editions.*
+*2 item(s) across all editions.*
+
+## Firewalls
+
+- 🟠 [Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html) — CVE-2026-162355  
+  <small>2026-12-31 · The Hacker News · [in digest]({{ '/2026/12/31/network-security-digest/' | relative_url }})</small>
+
+## VPN gateways
+
+- 🟠 [Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html) — CVE-2026-162355  
+  <small>2026-12-31 · The Hacker News · [in digest]({{ '/2026/12/31/network-security-digest/' | relative_url }})</small>
+
+## Routers
+
+- 🟠 [Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html) — CVE-2026-162355  
+  <small>2026-12-31 · The Hacker News · [in digest]({{ '/2026/12/31/network-security-digest/' | relative_url }})</small>
 
 ## Other
 

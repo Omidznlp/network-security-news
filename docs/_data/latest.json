@@ -1,99 +1,61 @@
 {
-  "date": "2026-09-18",
-  "url": "/2026/09/18/network-security-digest/",
-  "item_count": 20,
-  "critical_count": 4,
+  "date": "2026-12-31",
+  "url": "/2026/12/31/network-security-digest/",
+  "item_count": 3,
+  "critical_count": 1,
   "kev": [
-    "CVE-2026-76460"
+    "CVE-2026-19490"
   ],
-  "feeds_ok": 22,
-  "top_story_title": "Cisco ISE authentication bypass CVE-2026-76460 (CVSS 10.0) is on KEV with a 19 September deadline",
-  "top_story_summary": "Cisco has confirmed active exploitation of CVE-2026-76460, a maximum-severity authentication bypass in Cisco Identity Services Engine (ISE) and the ISE Passive Identity Connector (ISE-PIC). Cisco attributes it to insufficient authentication control on an API endpoint, which lets an unauthenticated, remote attacker bypass the web-based management interface and gain unauthorized access to the device. CISA added it to the Known Exploited Vulnerabilities catalogue on 2026-09-16 with a remediation due date of 2026-09-19 under BOD 26-04; ransomware use is listed as unknown.",
+  "feeds_ok": 23,
+  "top_story_title": "Mass exploitation of KEV-listed Citrix NetScaler auth bypass CVE-2026-19490: 9,337 endpoints scanned, 94 sessions hijacked in 8 seconds",
+  "top_story_summary": "SOCRadar reports a mass exploitation campaign on 24 December 2026 against internet-facing Citrix NetScaler appliances, scanning 9,337 endpoints across 69 countries for CVE-2026-19490 (CVSS 9.3). In one observed burst the actor obtained 94 unauthorized sessions in eight seconds. The flaw is an authentication bypass using an alternate path or channel, and it is on the CISA KEV catalog (added 2026-09-09, remediation due 2026-09-12 under BOD 26-04).",
   "top_actions": [
-    "Inventory every ISE and ISE-PIC node (including standby, PAN and MnT personas) with its running patch level, and apply the fixed release named in the Cisco advisory for CVE-2026-76460 - check the vendor advisory for the fixed release, it is not stated in these sources.",
-    "US federal agencies: the BOD 26-04 due date for CVE-2026-76460 is 2026-09-19. If you cannot meet it, follow CISA's instruction to apply vendor mitigations or discontinue use, and record the decision.",
-    "Remove the ISE administrative and API interfaces from any internet-facing or user-reachable path today; permit them only from a dedicated management VLAN or out-of-band network and jump hosts.",
-    "Assume pre-patch compromise on any ISE node that was reachable from an untrusted network: rotate admin credentials, API keys, pxGrid and node certificates, RADIUS/TACACS+ shared secrets and any ERS/OpenAPI service accounts after upgrading.",
-    "Review ISE for unexpected admin users, changed authorisation policies and profiles, new network device entries and modified shared secrets - a policy change is the quiet form of this compromise."
+    "Inventory every NetScaler ADC/Gateway with an internet-facing AAA vserver or Gateway vserver (SSL VPN, ICA Proxy, CVPN, RDP Proxy) and confirm each running build against Citrix's fixed-release table - check the vendor advisory for the fixed release, do not assume a build number.",
+    "Upgrade to the Citrix fixed build; in an HA pair upgrade the secondary first, fail over, then the primary.",
+    "Terminate all active sessions and revoke session tokens after upgrade - this exploit yields live sessions that survive the patch.",
+    "Rotate NetScaler admin credentials, nsroot, service-account passwords, API keys, device certificates and any secrets stored on the appliance.",
+    "Hunt back to at least 24 December 2026: unexpected sessions in aaad/ns.log, new local accounts, modified web resources under /netscaler and /var/netscaler, unusual outbound connections from the appliance."
   ],
   "executive_summary": [
-    "Cisco ISE CVE-2026-76460 (CVSS 10.0, unauthenticated authentication bypass on an API endpoint) is actively exploited and on CISA KEV with a 2026-09-19 due date - patch the identity platform first.",
-    "Cisco's September 2026 ASA/FTD/FMC hardening release states two of its flaws are already exploited, both in Firewall Management Center: a static credential issue and an authentication bypass.",
-    "Six further Cisco ASA/FTD advisories land at once - four denial of service (IKEv2 certificate, DTLS on 3100/4200, EIGRP, TCP DNS), one syslog CPU exhaustion, and an Object Group Search ACL bypass that lets blocked traffic through.",
-    "Check Point Security Management and Log Servers have a critical unauthenticated remote code execution as root, fixed via LivePatch, with no reported exploitation - this is the box that holds firewall policy.",
-    "Three ZDI advisories cover authenticated Cisco ISE flaws (CVE-2026-20176, CVE-2026-20211, CVE-2026-20235); they chain behind the auth bypass rather than standing alone.",
-    "No source in this window states a fixed version string. Take exact fixed releases from the vendor advisories, not from press coverage."
+    "Citrix NetScaler: KEV-listed authentication bypass CVE-2026-19490 is under mass exploitation - 9,337 endpoints in 69 countries scanned on 24 December 2026, 94 unauthorized sessions taken in eight seconds. Patch, then kill sessions and rotate secrets.",
+    "Ubiquiti: UniFi OS updates fix 10 flaws across UniFi routers, gateways and firewalls, including CVE-2026-162355 (CVSS 9.6), an external control of file name or path issue, plus a critical authentication bypass.",
+    "CISA added seven exploited vulnerabilities to KEV, one of which is in SonicWall SMA 1000 remote-access appliances - check your SMA 1000 estate against the SonicWall advisory.",
+    "Common thread this cycle: remote-access and edge appliances. Everything exploited here is reachable from the internet by design, so exposure reduction and post-patch credential rotation matter as much as the upgrade itself.",
+    "No genuinely AI-related network-device item in this window."
   ],
   "key_actions": [
-    "**Cisco** \u2014 Confirm the running ASA, FTD and FMC versions against Cisco's fixed-release table in the hardening advisory - check the vendor advisory for the fixed release, no version is stated in this source.",
-    "**Cisco** \u2014 Patch FMC before the managed FTD devices, then upgrade firewalls in the change window, HA pair secondary first, and verify policy deploy afterwards.",
-    "**Cisco** \u2014 Patch ISE and ISE-PIC to the fixed release named in the Cisco advisory - check the vendor advisory for the fixed release.",
-    "**Cisco** \u2014 Meet or formally document the CISA BOD 26-04 due date of 2026-09-19 if you are in scope; otherwise apply vendor mitigations or discontinue use as the KEV entry instructs.",
-    "**Cisco** \u2014 Upgrade ISE to the fixed release stated in the Cisco advisory - check the vendor advisory for the fixed release.",
-    "**Cisco** \u2014 Before the upgrade, capture ISE logs and configuration for forensics; patching overwrites some of the evidence you would want later.",
-    "**Check Point** \u2014 Confirm LivePatch is enabled and has actually applied the fix on every Security Management Server and Log Server - verify the installed patch level rather than assuming the channel delivered it.",
-    "**Check Point** \u2014 Remove management server access from any untrusted or internet-facing network; SmartConsole and management traffic belong on a dedicated management VLAN or out-of-band network."
+    "**Citrix** \u2014 Patch to the Citrix fixed build and run the vendor Integrity Checker Tool if one is offered for this advisory; check the vendor advisory for the fixed release rather than assuming a version.",
+    "**Citrix** \u2014 Terminate all active sessions and revoke session tokens after upgrade; assume session cookies were stolen on or after 24 December 2026.",
+    "**Ubiquiti** \u2014 Upgrade UniFi OS on all consoles, gateways and firewalls to the fixed release; verify image integrity against the vendor hash and check the vendor advisory for the fixed release number.",
+    "**Ubiquiti** \u2014 Disable WAN-side administration and remote management; reach the console through site-to-site VPN, Teleport/VPN or a jump host rather than an exposed port.",
+    "**SonicWall** \u2014 Identify every SMA 1000 appliance in the estate, including units kept for legacy remote access, and confirm the running firmware against the SonicWall advisory's fixed-release table.",
+    "**SonicWall** \u2014 Apply the SonicWall fixed release out of cycle; check the vendor advisory for the fixed release rather than assuming a build."
   ],
-  "ai_defenses": [
-    {
-      "vendor": "Check Point",
-      "solution": "Agentic network security management",
-      "what_it_does": "Check Point describes agentic AI taking on day-to-day security operations work in hybrid mesh environments, setting out four ways agentic network security management improves security operations where environments change faster than teams can manage them manually. The post describes the approach; it does not state a product name, release or availability date."
-    },
-    {
-      "vendor": "Palo Alto Networks",
-      "solution": "AI Application Security",
-      "what_it_does": "Palo Alto Networks describes its work on AI security and states it was named a Market Shaper in the 2026 September Gartner Emerging Market Quadrant for AI Application Security - Established Vendors. The collected text names no specific product, feature or capability detail."
-    }
-  ],
+  "ai_defenses": [],
   "headlines": [
     {
-      "title": "Cisco Secure Firewall Adaptive Security Appliance, Secure Firewall Threat Defense, and Secure Firewall Management Center Software Hardening Release: September 2026",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-asaftdfmc-uvpPROhN",
-      "summary": "Cisco's September 2026 hardening release for ASA, FTD and FMC software fixes multiple internally found flaws, two of them already exploited in Firewall Management Center.",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "summary": "Mass scanning on 24 December hit 9,337 internet-facing Citrix NetScaler endpoints with KEV-listed auth bypass CVE-2026-19490, taking 94 sessions in eight seconds.",
       "relevance": "critical",
-      "vendor": "Cisco",
-      "source": "Cisco PSIRT"
-    },
-    {
-      "title": "Cisco Zero-Day Highlights API Endpoint Authentication Issues",
-      "link": "https://www.darkreading.com/vulnerabilities-threats/cisco-zero-day-api-endpoint-authentication-issues",
-      "summary": "CVE-2026-76460, a CVSS 10.0 authentication bypass on a Cisco ISE API endpoint, is on CISA's KEV list with a 2026-09-19 remediation deadline.",
-      "relevance": "critical",
-      "vendor": "Cisco",
-      "source": "Dark Reading"
-    },
-    {
-      "title": "Cisco Warns of New Zero-Day ISE Auth Bypass (CVSS 10.0) Exploited in Active Attacks",
-      "link": "https://thehackernews.com/2026/09/cisco-warns-of-new-zero-day-ise-auth.html",
-      "summary": "Cisco confirms active exploitation of a maximum-severity ISE authentication bypass caused by insufficient authentication control on an API endpoint.",
-      "relevance": "critical",
-      "vendor": "Cisco",
+      "vendor": "Citrix",
       "source": "The Hacker News"
     },
     {
-      "title": "Critical Check Point Management Flaw Lets Unauthenticated Attackers Run Code as Root",
-      "link": "https://thehackernews.com/2026/09/critical-check-point-management-server.html",
-      "summary": "Check Point Security Management and Log Servers accept unauthenticated network requests that run code as root; a LivePatch fix is out with no reported exploitation.",
-      "relevance": "critical",
-      "vendor": "Check Point",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "summary": "Ubiquiti shipped UniFi OS updates for 10 flaws in UniFi routers, gateways and firewalls, including a critical authentication bypass and CVE-2026-162355 (CVSS 9.6).",
+      "relevance": "high",
+      "vendor": "Ubiquiti",
       "source": "The Hacker News"
     },
     {
-      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software IKEv2 Certificate Authentication Denial of Service Vulnerability",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-ikev2cert-dos-uWyc2xtv",
-      "summary": "An unauthenticated attacker can crash Cisco ASA and FTD firewalls by starting an IKEv2 VPN connection with a crafted certificate, and Cisco states there is no workaround.",
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "summary": "CISA added seven actively exploited vulnerabilities to the KEV catalog, one of them in SonicWall SMA 1000 remote-access appliances.",
       "relevance": "high",
-      "vendor": "Cisco",
-      "source": "Cisco PSIRT"
-    },
-    {
-      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software for Secure Firewall 3100 and 4200 Series DTLS Denial of Service Vulnerability",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-dtls-dos-Kp57HkyO",
-      "summary": "Crafted DTLS traffic reloads Cisco Secure Firewall 3100 and 4200 Series appliances running ASA or FTD software; Cisco states workarounds exist.",
-      "relevance": "high",
-      "vendor": "Cisco",
-      "source": "Cisco PSIRT"
+      "vendor": "SonicWall",
+      "source": "SecurityWeek"
     }
   ]
 }
