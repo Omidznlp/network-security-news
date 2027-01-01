@@ -8,6 +8,17 @@ permalink: /browse/archive/
 
 Everything published, grouped by period. Each page breaks the period down by vendor.
 
+## 2027 — 1 items
+
+- [Whole year]({{ '/browse/year/2027/' | relative_url }}) (1)
+
+**Months**
+
+- [January 2027]({{ '/browse/month/2027-01/' | relative_url }}) (1)
+
+**Weeks**
+
+
 ## 2026 — 26 items
 
 - [Whole year]({{ '/browse/year/2026/' | relative_url }}) (26)
@@ -18,6 +29,7 @@ Everything published, grouped by period. Each page breaks the period down by ven
 
 **Weeks**
 
+- [Week 53]({{ '/browse/week/2026-W53/' | relative_url }}) (1) <small>2027-01-01 to 2027-01-01</small>
 - [Week 38]({{ '/browse/week/2026-W38/' | relative_url }}) (26) <small>2026-09-17 to 2026-09-18</small>
 
 

@@ -6,7 +6,7 @@ permalink: /browse/ai/
 
 # AI & network devices
 
-*21 item(s) with an AI angle, across all editions.*
+*22 item(s) with an AI angle, across all editions.*
 
 Items where AI is part of the story: AI-assisted attacks or vulnerability discovery, AI/LLM/AIOps integrations on network gear, or prompt injection against network management.
 
@@ -74,6 +74,12 @@ Items where AI is part of the story: AI-assisted attacks or vulnerability discov
   <small>**AI angle:** None stated in this source.</small>
 - 🟠 [Securing the unpatchable in an age of AI-driven vulnerabilities](https://blog.talosintelligence.com/securing-the-unpatchable-in-an-age-of-ai-driven-vulnerabilities/)  
   <small>2026-09-17 · Cisco Talos · [in digest]({{ '/2026/09/17/network-security-digest/' | relative_url }})</small>
+
+## Multiple
+
+- 🟠 [NSA Cryptographic Update: Understanding the Cryptographic Risk Surface and Updating Your Security Posture to Combat New Threats](https://blog.checkpoint.com/security/nsa-cryptographic-update-understanding-the-cryptographic-risk-surface-and-updating-your-security-posture-to-combat-new-threats/)  
+  <small>2027-01-01 · Check Point Blog · [in digest]({{ '/2027/01/01/network-security-digest/' | relative_url }})</small>
+  <small>**AI angle:** None. The collector flagged this item as AI-related, but the source concerns cryptographic risk and post-quantum migration; it describes no AI attack, no AI integration on network gear and no AI defensive capability.</small>
 
 ## Palo Alto Networks
 
